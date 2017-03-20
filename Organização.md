@@ -7,7 +7,7 @@
 | Eduardo Brasil | [brasil.eduardo1@gmail.com](mailto:brasil.eduardo1@gmail.com)  | [@EduardoBrasil](https://github.com/EduardoBrasil) | 
 | Isaac  | [isaacbmota@gmail.com](mailto:isaacbmota@gmail.com) | [@isaacborges](https://github.com/isaacborges) |
 | João Pedro | [jplpereira@gmail.com](mailto:jplpereira@gmail.com) |[@jplpereira](https://github.com/jplpereira) |
-| Rudmar"Junior | [rudmar_junior@hotmail.com](mailto:rudmar_junior@hotmail.com) | [@Rudmar](https://github.com/Rudmar) |
+| Rudmar Junior | [rudmar_junior@hotmail.com](mailto:rudmar_junior@hotmail.com) | [@Rudmar](https://github.com/Rudmar) |
 
 ## Monitor
 | Nome  | E-mail | Git |
