@@ -1,4 +1,4 @@
-# Welcome to the GestaoEscolar wiki!
+# Bem-vindo a Wiki do projeto GestaoEscolar!
 
 ### Equipe
 | Nome  | E-mail | Git |
