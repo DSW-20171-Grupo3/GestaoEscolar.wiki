@@ -35,12 +35,14 @@ A técnica de entrevista foi muito utilizada nas reuniões com o cliente e ajudo
 
 * ### Observação do comportamento
 
-Permite observar como um gerente obtém, processa, compartilha e usa a informação para executar seu trabalho. No planejamento da observação do comportamento, os seguintes passos devem ser realizados:
-1. Decidir o que observar (atividades).
-2. Decidir em que nível de detalhe a atividade deve ser observada.
-3. Preparar material para a observação.
-4. Decidir quando observar
+> Permite observar como um gerente obtém, processa, compartilha e usa a informação para executar seu trabalho. No planejamento da observação do comportamento, os seguintes passos devem ser realizados:
+> 1. Decidir o que observar (atividades).
+> 2. Decidir em que nível de detalhe a atividade deve ser observada.
+> 3. Preparar material para a observação.
+> 4. Decidir quando observar
+> (Fonte: [CARVALHO, P. Técnicas de Levantamento de Requisitos. 2009.](http://pedrofcarvalho.com.br/PDF/ENGENHARIA_ANALISE_LEVANTAMENTO_REQUSITOS_2.pdf))
 
+A observação do comportamento realizada foi focada exatamente nas categorias de atividades realizadas pelos usuários do sistema e no script das atividades utilizadas por cada usuário.
 
 ## Modelagem
 
