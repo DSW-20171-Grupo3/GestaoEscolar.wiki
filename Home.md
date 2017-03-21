@@ -28,4 +28,4 @@ A empresa contratada pela escola-cliente também oferece um serviço extra de en
 
 O sistema atual depende da contratação de uma empresa que mantém o sistema. As escolas não recebem verba específica do governo para o seu pagamento, apenas uma parte do valor é custeada com o valor pago pelos alunos para a emissão das carteiras estudantis. Por conta da incerteza do recebimento de verba ou de um possível aumento no valor do serviço pago, a escola tem a necessidade de ter um sistema próprio para garantir a continuidade do controle de frequência dos alunos.
 
-A ideia deste projeto é desenvolver um sistema de gestão escolar que conte com um módulo com as mesmas funcionalidades do existente, corrigir a necessidade de cadastrar os novos alunos em duas bases de dados diferentes e incluir novas funcionalidades como, por exemplo, uma forma de o próprio responsável poder consultar o horário de entrada e saída do aluno.
+A ideia deste projeto é desenvolver um sistema de gestão escolar que conte com um módulo com as mesmas funcionalidades do sistema contratado pela escola e o estudar o desenvolvimento de outros módulos a serem acoplados neste sistema.
