@@ -14,7 +14,7 @@
 
 #### Artefatos Produzidos
 
-Esta Iteração teve como objetivo a formação da equipe e definição do tema.
+Esta Iteração teve como objetivo a formação da equipe e definição do tema e o planejamento da Iteração 1.
 
 A equipe é composta pelos membros:
  
@@ -26,6 +26,9 @@ A equipe é composta pelos membros:
 * William Gulgielmin
 
 E o tema que será trabalhado ao longo do projeto será o **Gestão Escolar**
+
+Planejamento da proxima Iteração
+[Plano de iteração](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Plano-de-Itera%C3%A7%C3%A3o)
 
 
 #### Fim da iteração
