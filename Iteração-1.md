@@ -1,6 +1,6 @@
 ### 1ª Iteração
 
-#### Gerentes da iteração: [Isaac Borges e Eduardo Brasil ]
+#### Gerentes da iteração: Isaac Borges e Eduardo Brasil 
 
 
 ### Data de início: 19/03/2017
