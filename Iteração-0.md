@@ -14,7 +14,7 @@
 
 #### Artefatos Produzidos
 
-Esta Iteração teve como objetivo a formação da equipe e definição do tema e o planejamento da Iteração 1.
+Papéis e ResponsabilidadesEsta Iteração teve como objetivo a formação da equipe e definição do tema e o planejamento da Iteração 1.</p>
 
 A equipe é composta pelos membros:
  
