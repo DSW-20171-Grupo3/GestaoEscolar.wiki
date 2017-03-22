@@ -14,17 +14,17 @@
 
 ## 2. Necessidades
 
-As necessidades das escolas estão relacionadas ao controle de assiduidade dos alunos: para se ter acesso de maneira rápida e efetiva às informações de todos os alunos quanto ao comparecimento à aula, para que o responsável tenha acesso a essa informação por outro meio que não dependesse necessariamente da sua ida a escola e para a geração de relatórios de frequência para os alunos bolsistas. Os bolsistas dependem desse documento para a comprovação de que o aluno está frequentando a escola e para a liberação de bolsa para a respectiva família.
+<p align="justify">As necessidades das escolas estão relacionadas ao controle de assiduidade dos alunos: para se ter acesso de maneira rápida e efetiva às informações de todos os alunos quanto ao comparecimento à aula, para que o responsável tenha acesso a essa informação por outro meio que não dependesse necessariamente da sua ida a escola e para a geração de relatórios de frequência para os alunos bolsistas. Os bolsistas dependem desse documento para a comprovação de que o aluno está frequentando a escola e para a liberação de bolsa para a respectiva família.</p>
 
 ## 3. Solução
 
-De forma a entender e atender as escolas, é proposto uma automatização do atual processo por meio de um sistema que cubra suas respectivas necessidades e resolva o problema principal atual das escolas, que é o dispêndio financeiro para a contratação de uma empresa terceirizada para disponibilizar um sistema. Assim, cada escola terá o sistema para si e dependerá apenas de manutenção.
+<p align="justify">De forma a entender e atender as escolas, é proposto uma automatização do atual processo por meio de um sistema que cubra suas respectivas necessidades e resolva o problema principal atual das escolas, que é o dispêndio financeiro para a contratação de uma empresa terceirizada para disponibilizar um sistema. Assim, cada escola terá o sistema para si e dependerá apenas de manutenção.</p>
 
-A solução controlará os horários de entrada e saída dos alunos a partir de um banco de dados unificado, tendo a capacidade de gerar relatórios e permitir a consulta de alunos a qualquer momento.
+<p align="justify">A solução controlará os horários de entrada e saída dos alunos a partir de um banco de dados unificado, tendo a capacidade de gerar relatórios e permitir a consulta de alunos a qualquer momento.</p>
 
-As características e benefícios que o sistema prevê abrange o controle de frequência automatizado e o controle de acesso dos alunos à escola, a confecção de relatórios de assiduidade dos alunos, a permissão de cadastro dos alunos assim como as opções de alterar, apagar e consultar. Também possibilita a consulta utilizando como chave de busca a matrícula, ano letivos, sala, se o aluno é bolsista ou não, entre outros.
+<p align="justify">As características e benefícios que o sistema prevê abrange o controle de frequência automatizado e o controle de acesso dos alunos à escola, a confecção de relatórios de assiduidade dos alunos, a permissão de cadastro dos alunos assim como as opções de alterar, apagar e consultar. Também possibilita a consulta utilizando como chave de busca a matrícula, ano letivos, sala, se o aluno é bolsista ou não, entre outros.</p>
 
-A solução trará benefícios a escola, aos pais e aos alunos. Para a escola ter a possibilidade de verificar a frequência de todos os seus alunos a qualquer instante, assim como a pedido dos responsáveis, além do relatório que é muito importante para os responsáveis. Sem a necessidade de pagar a uma empresa a disponibilização do sistema, as escolas poderão investir os recursos recebidos em outras áreas.
+<p align="justify">A solução trará benefícios a escola, aos pais e aos alunos. Para a escola ter a possibilidade de verificar a frequência de todos os seus alunos a qualquer instante, assim como a pedido dos responsáveis, além do relatório que é muito importante para os responsáveis. Sem a necessidade de pagar a uma empresa a disponibilização do sistema, as escolas poderão investir os recursos recebidos em outras áreas.</p>
 
 ## 4. Elicitação
 
@@ -37,9 +37,9 @@ Duas técnicas de elicitação foram utilizadas para realizar a elicitação de 
 > * conhecer os sentimentos do entrevistado sobre o estado corrente do sistema;
 > * obter metas organizacionais e pessoais; e
 > * levantar procedimentos informais.
-> (Fonte: [CARVALHO, P. Técnicas de Levantamento de Requisitos. 2009.](http://pedrofcarvalho.com.br/PDF/ENGENHARIA_ANALISE_LEVANTAMENTO_REQUSITOS_2.pdf))
+> (Fonte: [CARVALHO, P. Técnicas de Levantamento de Requisitos. 2009. (http://pedrofcarvalho.com.br/PDF/ENGENHARIA_ANALISE_LEVANTAMENTO_REQUSITOS_2.pdf))
 
-A técnica de entrevista foi muito utilizada nas reuniões com o cliente e ajudou na identificação do problema, a entender as reais necessidades e o que agregaria na solução proposta.
+<p align="justify">A técnica de entrevista foi muito utilizada nas reuniões com o cliente e ajudou na identificação do problema, a entender as reais necessidades e o que agregaria na solução proposta.</p>
 
 * ### Observação do comportamento
 
@@ -50,7 +50,7 @@ A técnica de entrevista foi muito utilizada nas reuniões com o cliente e ajudo
 > 4. Decidir quando observar
 > (Fonte: [CARVALHO, P. Técnicas de Levantamento de Requisitos. 2009.](http://pedrofcarvalho.com.br/PDF/ENGENHARIA_ANALISE_LEVANTAMENTO_REQUSITOS_2.pdf))
 
-A observação do comportamento realizada foi focada exatamente nas categorias de atividades realizadas pelos usuários do sistema e no script das atividades utilizadas por cada usuário.
+<p align="justify">A observação do comportamento realizada foi focada exatamente nas categorias de atividades realizadas pelos usuários do sistema e no script das atividades utilizadas por cada usuário.</p>
 
 ## Modelagem
 
