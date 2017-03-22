@@ -34,7 +34,7 @@ Farão parte como consultores do projeto um monitor, que terá como papel revisa
 
 ##### 3.1               Estrutura Organizacional
 
-A equipe foi projetada para trabalhar de forma igualitária, assim foi definido que toda tarefa será atribuida a uma dupla sendo um deles responsável pela tarefa, e a cada iteração deverá haver uma troca de atividades entre os membros afim de que todos trabalhem em todos os artefatos mantendo assim um entendimento completo a respeito do andamento do projeto, como demonstra a tabela Abaixo:
+A equipe foi projetada para trabalhar de forma igualitária, assim foi definido que toda tarefa será atribuida a uma dupla sendo um deles responsável pela tarefa, e a cada iteração deverá haver uma troca de duplas e atividades  afim de que todos trabalhem em todos os artefatos mantendo assim um entendimento completo a respeito do andamento do projeto, como demonstra a tabela Abaixo:
 
 Dupla responsável|Artefato|Responsável|
 ------------ | ------------------| --------|
