@@ -14,6 +14,7 @@
 | Isaac Borges | [isaacbmota@gmail.com](mailto:isaacbmota@gmail.com) | [@isaacborges](https://github.com/isaacborges) |
 | João Pedro | [jplpereira@gmail.com](mailto:jplpereira@gmail.com) |[@jplpereira](https://github.com/jplpereira) |
 | Rudmar Junior | [rudmar_junior@hotmail.com](mailto:rudmar_junior@hotmail.com) | [@Rudmar](https://github.com/Rudmar) |
+| William Gulgielmin | [gulgielmin.w@gmail.com](gulgielmin.w@gmail.com) | [@gulgis](https://github.com/gulgis) |
 
 ## 2.0 Colaboradores
 
