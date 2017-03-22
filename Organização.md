@@ -5,7 +5,7 @@
 | 21/03/2017 | 1.0    | Estrutura do documento, Equipe, Colaboradores     | João Pedro |
 | 21/03/2017 | 1.1    | Equipe, Colaboradores, Gerenciamento, Papéis, Artefatos  | Eduardo Brasil |
 
-## 1.0 Equipe
+## 1. Equipe
 
 | Nome  | E-mail | Git |
 | ------------- | ------------- | ------------- |
@@ -16,9 +16,9 @@
 | Rudmar Junior | [rudmar_junior@hotmail.com](mailto:rudmar_junior@hotmail.com) | [@Rudmar](https://github.com/Rudmar) |
 | William Gulgielmin | [gulgielmin.w@gmail.com](gulgielmin.w@gmail.com) | [@gulgis](https://github.com/gulgis) |
 
-## 2.0 Colaboradores
+## 2. Colaboradores
 
-Farão parte como consultores do projeto um monitor, que terá como papel revisar a documentação e orientar a equipe a cumprir as tarefas com suceso, e uma professora que terá como papel avaliar os artefatos criados assim como direcionar e orientar a equipe a tomar as decisões que levem o projeto a obter sucesso dentro das metas estabelecidas.
+<p align="justify">Farão parte como consultores do projeto um monitor, que terá como papel revisar a documentação e orientar a equipe a cumprir as tarefas com suceso, e uma professora que terá como papel avaliar os artefatos criados assim como direcionar e orientar a equipe a tomar as decisões que levem o projeto a obter sucesso dentro das metas estabelecidas.</p>
 
 ##### 2.1 Monitor
 | Nome  | E-mail | Git |
@@ -32,17 +32,15 @@ Farão parte como consultores do projeto um monitor, que terá como papel revisa
 
 ## 3.0 Gerenciamento
 
-##### 3.1               Estrutura Organizacional
+### 3.1 Estrutura Organizacional
 
-A equipe foi projetada para trabalhar de forma igualitária, assim foi definido que toda tarefa será atribuida a uma dupla sendo um deles responsável pela tarefa, e a cada iteração deverá haver uma troca de duplas e atividades  afim de que todos trabalhem em todos os artefatos mantendo assim um entendimento completo a respeito do andamento do projeto, como demonstra a tabela Abaixo:
+<p align="justify">A equipe foi projetada para trabalhar de forma igualitária, assim foi definido que toda tarefa será atribuida a uma dupla sendo um deles responsável pela tarefa, e a cada iteração deverá haver uma troca de duplas e atividades  afim de que todos trabalhem em todos os artefatos mantendo assim um entendimento completo a respeito do andamento do projeto, como demonstra a tabela Abaixo:</p>
 
 Dupla responsável|Artefato|Responsável|
 ------------ | ------------------| --------|
 João Pedro e Eduardo Brasil|Plano de Iteração|Eduardo Brasil|
 
-## 3.2 Papéis
-
-##### 3.3 Papéis e Responsabilidades
+### 3.2 Papéis e Responsabilidades
 
 Pessoa|Papel
 ------------ | -------------|
