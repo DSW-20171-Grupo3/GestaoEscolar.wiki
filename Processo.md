@@ -5,9 +5,9 @@
 |21/03/2017|1.0|Criação e finalização do documento|Eduardo Brasil|
 
 ## Ciclo
-O ciclo de vida é a estrutura que contem os processos,tarefas e atividades que contemplam o desenvolvimento de software, abrangendo o ciclo de vida do sistema, incluindo desde a definição de requisitos até o termino do seu desenvolvimento. 
+<p align="justify">O ciclo de vida é a estrutura que contem os processos,tarefas e atividades que contemplam o desenvolvimento de software, abrangendo o ciclo de vida do sistema, incluindo desde a definição de requisitos até o termino do seu desenvolvimento.</p>
 
-O modelo utilizado no desenvolvimento deste sistema será o modelo Espiral 
+O modelo utilizado no desenvolvimento deste sistema será o modelo Espiral.
 
 ##### Ciclo de vida Espiral
 ![Modelo representando as fases do sistema (Retirado do site DevMedia)](http://arquivo.devmedia.com.br/REVISTAS/es/imagens/36/4/image007.jpg)
@@ -16,7 +16,7 @@ Imagem retirada do site DevMedia.com
 
 ## Metodologia
 
-Cada iteração ou volta a uma fase do processo de vida de um software (viabilidade do projeto, definição de requisitos, desenvolvimento e teste,...). Ao mesmo tempo, cada volta é seccionada em 4 setores, da seguinte forma:
+<p align="justify">Cada iteração ou volta a uma fase do processo de vida de um software (viabilidade do projeto, definição de requisitos, desenvolvimento e teste,...). Ao mesmo tempo, cada volta é seccionada em 4 setores, da seguinte forma:</p>
 
 0.  Iteração: Formação da equipe e definição do projeto 
 1.  Iteração: Viabilidade do projeto
