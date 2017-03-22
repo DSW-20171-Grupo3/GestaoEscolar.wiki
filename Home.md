@@ -1,6 +1,12 @@
-Projeto da disciplina de Desenho de Software do curso de Engenharia de Software da Universidade de Brasília
+## Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|21/03/2017|1.0|Criação do documento|João Pedro|
 
 ---
+
+Projeto da disciplina de Desenho de Software do curso de Engenharia de Software da Universidade de Brasília
 
 ## 1. Visão Geral do Projeto
 
