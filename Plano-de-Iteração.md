@@ -1,6 +1,6 @@
 # **Plano da Iteração 1**
 
-##  ***#PartiuFormar***
+##  ***#Gestão Escolar***
 
 ### **Versão 1.0**
 
