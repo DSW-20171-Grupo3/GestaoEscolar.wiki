@@ -55,20 +55,5 @@ O sistema será desenvolvido em 4 iterações e cada iteração irá conter os s
 * Modelos de banco de dados
 * Especificação dos Casos de Teste
 
-O sistema deverá conter os seguintes artefatos
-
-* Documento de Visão
-* Documento de Arquitetura de Software
-* Plano de Desenvolvimento de Software
-* Plano de Gerência e Configuração
-* Regras de Negócio
-* Especificação Suplementar
-* Glossário
-* Modelo de Domínio
-* Diagrama de Classes
-* Diagrama de Atores
-* Diagrama de Casos de Uso
-* Modelos de banco de dados
-
 
 Referencia: http://www.devmedia.com.br/ciclos-de-vida-do-software-artigo-revista-engenharia-de-software-magazine-36/21099
