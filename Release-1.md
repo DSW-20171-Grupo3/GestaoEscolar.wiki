@@ -1,1 +1,2 @@
-Iteração 0
+
+>> * [Iteração 0](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Itera%C3%A7%C3%A3o-0)
