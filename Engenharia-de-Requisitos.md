@@ -1,3 +1,11 @@
+## Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|21/03/2017|1.0|Criação do documento|João Pedro|
+
+---
+
 ## 1. Identificação do problema
 
 A rede pública estadual de educação do Distrito Federal passou por uma atualização no processo de chamada e frequência escolar nos últimos anos. O processo era realizado manualmente pelos professores, guardados na própria escola e de difícil acesso até ter a implementação de um sistema para realizar essa função. Entretanto, o sistema novo não facilitou a realização de relatórios de assiduidade dos alunos, que é importante principalmente para os alunos bolsistas que dependem desse documento para o recebimento correto de bolsas do governo.
