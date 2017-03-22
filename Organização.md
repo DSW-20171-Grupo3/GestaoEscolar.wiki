@@ -3,7 +3,7 @@
 | Data  | Versão | Descrição                          | Responsável     |
 |-------|--------|------------------------------------|-----------------|
 | 21/03/2017 | 1.0    | Estrutura do documento, Equipe, Colaboradores     | João Pedro |
-| 21/03/2017 | 1.1    | Equipe, Colaboradores, Gerenciamento, Papéis, Artefatos  | Eduardo Gomes |
+| 21/03/2017 | 1.1    | Equipe, Colaboradores, Gerenciamento, Papéis, Artefatos  | Eduardo Brasil |
 
 ## 1.0 Equipe
 
