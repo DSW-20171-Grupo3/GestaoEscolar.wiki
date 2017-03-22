@@ -37,7 +37,7 @@ Duas técnicas de elicitação foram utilizadas para realizar a elicitação de 
 > * conhecer os sentimentos do entrevistado sobre o estado corrente do sistema;
 > * obter metas organizacionais e pessoais; e
 > * levantar procedimentos informais.
-> (Fonte: [CARVALHO, P. Técnicas de Levantamento de Requisitos. 2009. (http://pedrofcarvalho.com.br/PDF/ENGENHARIA_ANALISE_LEVANTAMENTO_REQUSITOS_2.pdf))
+> (Fonte: [CARVALHO, P. Técnicas de Levantamento de Requisitos. 2009](http://pedrofcarvalho.com.br/PDF/ENGENHARIA_ANALISE_LEVANTAMENTO_REQUSITOS_2.pdf))
 
 <p align="justify">A técnica de entrevista foi muito utilizada nas reuniões com o cliente e ajudou na identificação do problema, a entender as reais necessidades e o que agregaria na solução proposta.</p>
 
