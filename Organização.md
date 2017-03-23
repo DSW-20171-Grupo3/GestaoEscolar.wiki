@@ -9,7 +9,7 @@
 
 | Nome  | E-mail | Git |
 | ------------- | ------------- | ------------- |
-| Anderson  | [andersoonn.ams@gmail.com](mailto:andersoonn.ams@gmail.com)  | [@andersonms1](https://github.com/andersonms1) |
+| Anderson Silva| [andersoonn.ams@gmail.com](mailto:andersoonn.ams@gmail.com)  | [@andersonms1](https://github.com/andersonms1) |
 | Eduardo Brasil | [brasil.eduardo1@gmail.com](mailto:brasil.eduardo1@gmail.com)  | [@EduardoBrasil](https://github.com/EduardoBrasil) | 
 | Isaac Borges | [isaacbmota@gmail.com](mailto:isaacbmota@gmail.com) | [@isaacborges](https://github.com/isaacborges) |
 | João Pedro | [jplpereira@gmail.com](mailto:jplpereira@gmail.com) |[@jplpereira](https://github.com/jplpereira) |
