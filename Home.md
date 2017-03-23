@@ -34,4 +34,4 @@ Projeto da disciplina de Desenho de Software do curso de Engenharia de Software 
 
 <p align="justify">O sistema atual depende da contratação de uma empresa que mantém o sistema. As escolas não recebem verba específica do governo para o seu pagamento, apenas uma parte do valor é custeada com o valor pago pelos alunos para a emissão das carteiras estudantis. Por conta da incerteza do recebimento de verba ou de um possível aumento no valor do serviço pago, a escola tem a necessidade de ter um sistema próprio para garantir a continuidade do controle de frequência dos alunos.</p>
 
-<p align="justify">O objetivo deste projeto é desenvolver um sistema de gestão escolar que conte com um módulo com as mesmas funcionalidades do sistema contratado pela escola e o estudar o desenvolvimento de outros módulos a serem acoplados neste sistema.</p>
+<p align="justify">O objetivo deste projeto é desenvolver um sistema de gestão escolar que conte com um módulo com as mesmas funcionalidades do sistema contratado pela escola e possivelmente desenvolver outros módulos a serem acoplados neste sistema.</p>
