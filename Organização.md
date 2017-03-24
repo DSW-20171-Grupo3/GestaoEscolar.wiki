@@ -13,6 +13,7 @@
 | Eduardo Brasil | [brasil.eduardo1@gmail.com](mailto:brasil.eduardo1@gmail.com)  | [@EduardoBrasil](https://github.com/EduardoBrasil) | 
 | Isaac Borges | [isaacbmota@gmail.com](mailto:isaacbmota@gmail.com) | [@isaacborges](https://github.com/isaacborges) |
 | João Pedro | [jplpereira@gmail.com](mailto:jplpereira@gmail.com) |[@jplpereira](https://github.com/jplpereira) |
+| Matheus Mello | [mat.mello93@gmail.com](mailto:mat.mello93@gmail.com) | [@matmello](https://github.com/matmello)|
 | Rudmar Junior | [rudmar_junior@hotmail.com](mailto:rudmar_junior@hotmail.com) | [@Rudmar](https://github.com/Rudmar) |
 | William Gulgielmin | [gulgielmin.w@gmail.com](gulgielmin.w@gmail.com) | [@gulgis](https://github.com/gulgis) |
 
