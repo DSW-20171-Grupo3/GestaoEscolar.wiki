@@ -44,7 +44,7 @@ João Pedro e Eduardo Brasil|Plano de Iteração|Eduardo Brasil|
 
 Pessoa|Papel
 ------------ | -------------|
-Anderson|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
+Anderson Silva|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Eduardo Brasil|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 João Pedro|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Rudmar Junior|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
