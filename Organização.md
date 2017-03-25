@@ -24,7 +24,7 @@ Projeto da disciplina de Desenho de Software do curso de Engenharia de Software 
 
 <p align="justify">Na escola utilizada como cliente, o controle de acesso é realizado através da identificação dos alunos matriculados por meio de uma carteira estudantil com uma cor específica de cada segmento. Contém em seu verso um código de barras gerado a partir do número de matrícula do aluno e que deve ser lido através de um leitor ótico instalado na portaria da escola. Desta forma, apenas os portadores da identificação têm acesso às dependências da escola.</p>
 
-<p align="justify">No ato da leitura do código de barras, o software registra a data e o horário de entrada de cada aluno para consulta imediata ou futuros relatórios sobre a sua frequência de presença. Esses relatórios são principalmente dos alunos de baixa renda que de famílias beneficiárias de bolsas governamentais cujo recebimento é condicionado ao compromisso dos filhos na escola.</p>
+<p align="justify">No ato da leitura do código de barras, o software registra a data e o horário de entrada de cada aluno para consulta imediata ou futuros relatórios sobre a sua frequência de presença. Esses relatórios são importantes principalmente aos alunos de baixa renda que de famílias beneficiárias de bolsas governamentais cujo recebimento é condicionado ao compromisso dos filhos na escola.</p>
 
 <p align="justify">As carteiras estudantis são recolhidas após a leitura do código de barras, separadas pelas cores de cada segmento e pela turma e entregues apenas no horário da saída de cada uma das turmas.</p>
 
