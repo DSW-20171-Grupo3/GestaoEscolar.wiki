@@ -1,70 +1,37 @@
-### Histórico de Versões
+## Histórico de Revisões
 
-| Data  | Versão | Descrição                          | Responsável     |
-|-------|--------|------------------------------------|-----------------|
-| 21/03/2017 | 1.0    | Estrutura do documento, Equipe, Colaboradores     | João Pedro |
-| 21/03/2017 | 1.1    | Equipe, Colaboradores, Gerenciamento, Papéis, Artefatos  | Eduardo Brasil |
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|21/03/2017|1.0|Criação do documento|João Pedro|
 
-## 1. Equipe
+---
 
-| Nome  | E-mail | Git |
-| ------------- | ------------- | ------------- |
-| Anderson Silva| [andersoonn.ams@gmail.com](mailto:andersoonn.ams@gmail.com)  | [@andersonms1](https://github.com/andersonms1) |
-| Eduardo Brasil | [brasil.eduardo1@gmail.com](mailto:brasil.eduardo1@gmail.com)  | [@EduardoBrasil](https://github.com/EduardoBrasil) | 
-| Isaac Borges | [isaacbmota@gmail.com](mailto:isaacbmota@gmail.com) | [@isaacborges](https://github.com/isaacborges) |
-| João Pedro | [jplpereira@gmail.com](mailto:jplpereira@gmail.com) |[@jplpereira](https://github.com/jplpereira) |
-| Matheus Mello | [mat.mello93@gmail.com](mailto:mat.mello93@gmail.com) | [@matmello](https://github.com/matmello)|
-| Rudmar Junior | [rudmar_junior@hotmail.com](mailto:rudmar_junior@hotmail.com) | [@Rudmar](https://github.com/Rudmar) |
-| William Gulgielmin | [gulgielmin.w@gmail.com](gulgielmin.w@gmail.com) | [@gulgis](https://github.com/gulgis) |
+Projeto da disciplina de Desenho de Software do curso de Engenharia de Software da Universidade de Brasília
 
-## 2. Colaboradores
+## 1. Visão Geral do Projeto
 
-<p align="justify">Farão parte como consultores do projeto um monitor, que terá como papel revisar a documentação e orientar a equipe a cumprir as tarefas com suceso, e uma professora que terá como papel avaliar os artefatos criados assim como direcionar e orientar a equipe a tomar as decisões que levem o projeto a obter sucesso dentro das metas estabelecidas.</p>
+<p align="justify">O projeto consistirá em um sistema para a gestão de escolas públicas da rede estadual de educação do Distrito Federal cujo primeiro módulo a ser desenvolvido será um controle de assiduidade de alunos.</p>
 
-##### 2.1 Monitor
-| Nome  | E-mail | Git |
-| ------------- | ------------- | ------------- |
-| Rafael Akiyoshi | [rafael.akiyoshi@gmail.com](mailto:rafael.akiyoshi@gmail.com)  | [@rafaelakiyoshi](https://github.com/rafaelakiyoshi) |
+## 2. Histórico
 
-##### 2.2 Professora Orientadora
-| Nome  | E-mail | Git |
-| ------------- | ------------- | ------------- |
-| Milene Serrano | [mileneserrano@gmail.com](mailto:mileneserrano@gmail.com)  | [@mileneserrano](https://github.com/mileneserrano) |
+<p align="justify">Anteriormente, o controle de assiduidade dos alunos somente era realizado através dos diários de classe, que eram de papel e preenchidos à mão pelos professores. Eles eram recolhidos pela direção de cada após o término de cada turno e armazenados na própria escola. Desta forma, o acesso às informações sobre a frequência dos alunos deveria ser realizado através de uma consulta manual nos diários da turma daquele aluno.</p>
 
-## 3.0 Gerenciamento
+<p align="justify">A partir do ano de 2012, o Governo do Distrito Federal criou o DICEL (Diário de Classe Eletrônico) que era uma planilha de Excel com macros e cuja adesão por parte dos professores era opcional. Sendo assim, a direção da escola passou a ter informações sobre a assiduidade apenas questionando aos professores ou ao final de cada bimestre, quando os professores entregavam os diários fechados. Em alguns casos, a direção, quando questionada sobre a presença de algum aluno por um responsável, ao não conseguir entrar em contato com um professor, tinha que ligar para um colega de classe do aluno para saber se ele esteve presente.</p>
 
-### 3.1 Estrutura Organizacional
+<p align="justify">Por conta destes problemas, as escolas se viram obrigadas a fazer o controle de assiduidade dos alunos por conta própria e acabaram por contratar empresas para implementar algum sistema para realizá-lo.</p>
 
-<p align="justify">A equipe foi projetada para trabalhar de forma igualitária, assim foi definido que toda tarefa será atribuida a uma dupla sendo um deles responsável pela tarefa, e a cada iteração deverá haver uma troca de duplas e atividades  afim de que todos trabalhem em todos os artefatos mantendo assim um entendimento completo a respeito do andamento do projeto, como demonstra a tabela Abaixo:</p>
+## 3. O sistema atual
 
-Dupla responsável|Artefato|Responsável|
------------- | ------------------| --------|
-João Pedro e Eduardo Brasil|Plano de Iteração|Eduardo Brasil|
+<p align="justify">Na escola utilizada como cliente, o controle de acesso é realizado através da identificação dos alunos matriculados por meio de uma carteira estudantil com uma cor específica de cada segmento. Contém em seu verso um código de barras gerado a partir do número de matrícula do aluno e que deve ser lido através de um leitor ótico instalado na portaria da escola. Desta forma, apenas os portadores da identificação têm acesso às dependências da escola.</p>
 
-### 3.2 Papéis e Responsabilidades
+<p align="justify">No ato da leitura do código de barras, o software registra a data e o horário de entrada de cada aluno para consulta imediata ou futuros relatórios sobre a sua frequência de presença. Esses relatórios são principalmente dos alunos de baixa renda que de famílias beneficiárias de bolsas governamentais cujo recebimento é condicionado ao compromisso dos filhos na escola.</p>
 
-Pessoa|Papel
------------- | -------------|
-Anderson Silva|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
-Eduardo Brasil|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
-João Pedro|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
-Rudmar Junior|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
-William Gulgielmin|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
+<p align="justify">As carteiras estudantis são recolhidas após a leitura do código de barras, separadas pelas cores de cada segmento e pela turma e entregues apenas no horário da saída de cada uma das turmas.</p>
 
+<p align="justify">A empresa contratada pela escola-cliente também oferece um serviço extra de envio de SMS para o celular do responsável do aluno, avisando sobre o horário de entrada e de saída da escola. Para isso, o responsável interessado deve pagar uma taxa semestral de R$ 20,00.</p>
 
-## 4.0 Artefatos
+## 4. A solução proposta
 
-O sistema deverá conter os seguintes artefatos.
+<p align="justify">O sistema atual depende da contratação de uma empresa que mantém o sistema. As escolas não recebem verba específica do governo para o seu pagamento, apenas uma parte do valor é custeada com o valor pago pelos alunos para a emissão das carteiras estudantis. Por conta da incerteza do recebimento de verba ou de um possível aumento no valor do serviço pago, a escola tem a necessidade de ter um sistema próprio para garantir a continuidade do controle de frequência dos alunos.</p>
 
-* Documento de Visão
-* Documento de Arquitetura de Software
-* Plano de Desenvolvimento de Software
-* Plano de Gerência e Configuração
-* Regras de Negócio
-* Especificação Suplementar
-* Glossário
-* Modelo de Domínio
-* Diagrama de Classes
-* Diagrama de Atores
-* Diagrama de Casos de Uso
-* Modelos de banco de dados
+<p align="justify">O objetivo deste projeto é desenvolver um sistema de gestão escolar que conte com um módulo com as mesmas funcionalidades do sistema contratado pela escola e possivelmente desenvolver outros módulos a serem acoplados neste sistema.</p>
