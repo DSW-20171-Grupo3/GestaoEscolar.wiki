@@ -28,4 +28,40 @@
 | ------------- | ------------- | ------------- |
 | Milene Serrano | [mileneserrano@gmail.com](mailto:mileneserrano@gmail.com)  | [@mileneserrano](https://github.com/mileneserrano) |
 
+## Gerenciamento
 
+###  Estrutura Organizacional
+
+<p align="justify">A equipe foi projetada para trabalhar de forma igualitária, assim foi definido que toda tarefa será atribuida a uma dupla sendo um deles responsável pela tarefa, e a cada iteração deverá haver uma troca de duplas e atividades  afim de que todos trabalhem em todos os artefatos mantendo assim um entendimento completo a respeito do andamento do projeto, como demonstra a tabela Abaixo:</p>
+
+Dupla responsável|Artefato|Responsável|
+------------ | ------------------| --------|
+João Pedro e Eduardo Brasil|Plano de Iteração|Eduardo Brasil|
+
+###  Papéis e Responsabilidades
+
+Pessoa|Papel
+------------ | -------------|
+Anderson Silva|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
+Eduardo Brasil|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
+João Pedro|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
+Rudmar Junior|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
+William Gulgielmin|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
+
+
+##  Artefatos
+
+O sistema deverá conter os seguintes artefatos.
+
+* Documento de Visão
+* Documento de Arquitetura de Software
+* Plano de Desenvolvimento de Software
+* Plano de Gerência e Configuração
+* Regras de Negócio
+* Especificação Suplementar
+* Glossário
+* Modelo de Domínio
+* Diagrama de Classes
+* Diagrama de Atores
+* Diagrama de Casos de Uso
+* Modelos de banco de dados
