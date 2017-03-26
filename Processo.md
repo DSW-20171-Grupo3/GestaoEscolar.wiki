@@ -7,12 +7,7 @@
 ## Ciclo
 <p align="justify">O ciclo de vida é a estrutura que contem os processos,tarefas e atividades que contemplam o desenvolvimento de software, abrangendo o ciclo de vida do sistema, incluindo desde a definição de requisitos até o termino do seu desenvolvimento.</p>
 
-O modelo utilizado no desenvolvimento deste sistema será o modelo Espiral.
-
-##### Ciclo de vida Espiral
-![Modelo representando as fases do sistema (Retirado do site DevMedia)](http://arquivo.devmedia.com.br/REVISTAS/es/imagens/36/4/image007.jpg)
-Imagem retirada do site DevMedia.com
-
+O modelo utilizado no desenvolvimento deste sistema será o AUP.
 
 ## Metodologia
 
