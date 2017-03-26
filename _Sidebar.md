@@ -6,7 +6,7 @@
 
 **Documentos de Análise**
 
-[Documento de Visão](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Vis%C3%A3o)
+[Documento de Visão](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Documento-de-Vis%C3%A3o)
 
 [Engenharia de Requisitos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Engenharia-de-Requisitos)
 
