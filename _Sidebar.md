@@ -8,6 +8,8 @@
 
 [Documento de Visão](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Documento-de-Vis%C3%A3o)
 
+[Plano de Gerenciamento de Riscos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-de-Risco)
+
 [Engenharia de Requisitos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Engenharia-de-Requisitos)
 
 [Regras de Negócio](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Regras-de-Neg%C3%B3cio)
