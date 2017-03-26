@@ -18,7 +18,7 @@ Papéis e ResponsabilidadesEsta Iteração teve como objetivo a formação da eq
 
 A equipe é composta pelos membros:
  
-* Anderson	
+* Anderson Silva
 * Eduardo Brasil
 * Isaac Borges
 * João Pedro
