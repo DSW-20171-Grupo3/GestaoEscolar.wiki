@@ -3,7 +3,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |21/03/2017|1.0|Criação e termino do documento|Eduardo Brasil|
-|25/03/2017|1.1|Refinamento do documento|Anderson Silva|
+
 
 ### Iteração 0
 
