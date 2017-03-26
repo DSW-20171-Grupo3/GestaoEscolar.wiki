@@ -10,6 +10,12 @@
 
 [Engenharia de Requisitos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Engenharia-de-Requisitos)
 
+[Regras de Negócio](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Regras-de-Neg%C3%B3cio)
+
+[Documento de Casos de Uso](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Casos-de-Uso)
+
+[Especificação Suplementar](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
+
 [Release 1](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Release-1)
 
 [Processo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Processo)
