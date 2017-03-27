@@ -1,7 +1,5 @@
 # **Plano de Gerenciamento de Riscos**
 
-##  ***#Gestão Escolar***
-
 ### **Versão 1.0**
 
 ### Histórico da Revisão
