@@ -49,3 +49,13 @@ Baixa | 20% < P <= 40% | 2
 Moderada | 40% < P <= 60% | 3
 Alta | 60% < P <= 80% | 4
 Muito Alta | 80% < P <= 100% | 5
+
+**4.2 Impacto**
+
+Impacto (I) | Descrição | Peso
+-------|-------------------|-----|
+Muito Baixo | Quase que imperceptível ao projeto | 1
+Baixo | Pouca influência no desenvolvimento do projeto | 2
+Moderado | Notável ao projeto, mas sem grandes consequências | 3
+Alto | Dificulta o desenvolvimento do projeto | 4
+Muito Alto | Impossibilita o prosseguimento do projeto | 5
