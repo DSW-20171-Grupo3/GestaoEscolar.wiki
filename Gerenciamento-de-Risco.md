@@ -45,3 +45,7 @@ Para que seja possível qualificar os riscos é necessário definir critérios d
 Probabilidade (P) | Intervalo | Peso
 -------|-----|-----|
 Muito Baixa | 0 <= P <=20% | 1
+Baixa | 20% < P <= 40% | 2
+Moderada | 40% < P <= 60% | 3
+Alta | 60% < P <= 80% | 4
+Muito Alta | 80% < P <= 100% | 5
