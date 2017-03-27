@@ -54,4 +54,8 @@ Duas técnicas de elicitação foram utilizadas para realizar a elicitação de 
 
 ## Modelagem
 
+* [Diagrama de Classes](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Classes)
+
+* [Modelo de Domínio](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Modelo-de-Dominio)
+
 ## Análise
