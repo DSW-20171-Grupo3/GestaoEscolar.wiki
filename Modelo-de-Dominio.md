@@ -2,14 +2,12 @@
 
 ##  ***#Gestão Escolar***
 
-### **Versão 1.0**
-
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 26/03/2017|1.0| Criação e modelagem do modelo de domínio | Willian Gulgielmin
 
-### Modelo
+### **Versão 1.0**
 
 ![Modelo](http://i.imgur.com/j0caZUn.png)
 
