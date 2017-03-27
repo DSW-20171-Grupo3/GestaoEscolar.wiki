@@ -21,4 +21,5 @@ Histórico de Revisão
 
 <p align="justify">Um usuário especial (diretor, coordenador, dono) deve adicionar ou remover um aluno.</p>
 
+### 1.4 Diagrama de caso de uso
 <a href="http://pt-br.tinypic.com?ref=j5gxsy" target="_blank"><img src="http://i68.tinypic.com/j5gxsy.png" border="0" alt="Image and video hosting by TinyPic"></a>
