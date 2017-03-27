@@ -10,4 +10,4 @@
 
 ![Modelagem](https://preview.ibb.co/fsdSYv/fluxo2.png)
 
-O diagrama pode ser vista com mais detalhes [aqui](https://preview.ibb.co/fsdSYv/fluxo2.png)
+O diagrama pode ser visto com mais detalhes [aqui](https://preview.ibb.co/fsdSYv/fluxo2.png)
