@@ -16,7 +16,7 @@
 
 [Gerenciamento de Riscos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-de-Risco)
 
-[Gerenciamento de Tempo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-de-Tempo)
+[Gerenciamento do Tempo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-do-Tempo)
 
 [Gerenciamento dos Custos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-dos-Custos)
 
