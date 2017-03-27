@@ -9,6 +9,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 21/03/2017|1.0|Estrutura do documento|Eduardo Brasil
 26/03/2017|1.1|Revisão do documento|Anderson Silva
+26/03/2017|1.2|Revisão do documento|Rudmar Rodrigues
 
 #### 1. Introdução
 
