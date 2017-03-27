@@ -35,3 +35,13 @@ O processo de gerenciamento de riscos dá a visão do que será realizado com re
 * **Externo:** Políticas, Infraestrutura, Condições climáticas.
 * **Organizacional:** Dependências do projeto.
 * **Gerencial:** Planejamento, Controle.
+
+### 4. Definições de Probabilidade e Impacto dos Riscos
+
+Para que seja possível qualificar os riscos é necessário definir critérios de probabilidade e impacto em diferentes níveis. Os pesos estipulados em cada um auxiliam na confecção da matriz de probabilidade e impacto.
+
+**4.1 Probabilidade**
+
+Probabilidade (P) | Intervalo | Peso
+-------|-----|-----|
+Muito Baixa | 0 <= P <=20% | 1
