@@ -4,11 +4,11 @@
 
 [Organização](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Organiza%C3%A7%C3%A3o)
 
+[Glossário](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Glossário)
+
 **Documentos de Análise**
 
 [Documento de Visão](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Documento-de-Vis%C3%A3o)
-
-[Glossário](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Glossário)
 
 **Gerência**
 
