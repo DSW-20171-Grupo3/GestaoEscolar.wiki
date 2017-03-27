@@ -99,3 +99,14 @@ Causa | Risco | Descrição | Impacto
 Motivação com o projeto | RP01 | Interesse do cliente evoluir o projeto | Continuidade do projeto
 Visão de mercado para o produto | RP02 | Investimento financeiro no produto | Desenvolvimento de novas funcionalidades
 Alta produtividade da equipe | RP03 | Entregas antes do previsto | Tempo extra para revisar artefatos, melhorar código
+
+### 6. Análise e respostas aos riscos
+
+**Riscos Negativos**
+
+Risco | Probab. | Impacto | Prior. | Ação 
+---- | ---- | ---- | ---- | -----
+R01 | Moderada |  Alto | Média | Prevenir - Realizar treinamentos
+R02 | Alta | Alto | Média | Mitigar - Fixar dia de reunião
+R03 | Moderada | Moderado | Média | Mitigar - Refazer planejamento
+R04
