@@ -65,6 +65,7 @@ O Gestão Escolar é uma solução web, para poder acessar é necessário possui
 #### 5. Visão Geral do Sistema
 A proposta do Gestão Escolar é oferecer um acompanhamento em tempo real das presenças de alunos, onde pais, professores ou interessados possam ter um controle geral de presenças.
 ##### 5.1 Perspectiva do Sistema
+O sistema deverá atualizar uma planilha de presença através de uma plataforma web, um usuário com privilégio deve constatar a presença do aluno, por meio de carteirinha ou chamada oral, confirmando sua presença no sistema. As atualizações serão diárias, aumentando a visibilidade proporcionada aos pais de alunos e para direção.
 
 ##### 5.2 Suposições e Dependências
 É necessário um computador ou celular com acesso à internet. Ainda é necessário possuir um navegador com suporte as tecnologias java na versão 1.8.
