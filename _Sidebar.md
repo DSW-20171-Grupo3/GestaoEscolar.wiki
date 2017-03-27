@@ -16,9 +16,9 @@
 
 > :white_check_mark: [Gerenciamento de Riscos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-de-Risco)
 
-> :white_check_mark: [Gerenciamento do Tempo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-do-Tempo)
+> :arrows_counterclockwise: [Gerenciamento do Tempo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-do-Tempo)
 
-> :white_check_mark: [Gerenciamento dos Custos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-dos-Custos)
+> :arrows_counterclockwise: [Gerenciamento dos Custos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-dos-Custos)
 
 ### Requisitos
 
