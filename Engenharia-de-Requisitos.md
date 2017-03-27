@@ -3,6 +3,8 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |21/03/2017|1.0|Criação do documento|João Pedro|
+|27/03/2017|1.1|Atualização do Documento|Matheus Mello|
+
 
 ---
 
