@@ -47,7 +47,7 @@ Imagem retirada do site DevMedia.com
 O sistema será desenvolvido em 4 iterações e cada iteração irá conter os seguintes artefatos que serão evoluidos a cada iteração.
 
 * Plano de Iteração
-* Modelo de Dominio
+* Modelo de Domínio
 * Diagrama de Classes
 * Diagrama de Casos de Uso
 * Diagrama de Sequência de Sistema
