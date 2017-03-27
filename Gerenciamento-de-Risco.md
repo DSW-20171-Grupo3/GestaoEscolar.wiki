@@ -85,7 +85,9 @@ Alta | 16 - 25
 **5.1 Riscos Negativos**
 
 Causa | Risco | Descrição | Impacto
------ | ---- | ---- | -------
+---- | ---- | ---- | ----
 Inexperiência da equipe | R01 | Dificuldades com a tecnologia de desenvolvimento | Produtividade baixa e atraso nas entregas
-Integrantes com grades horárias muito divergentes e pouca disponibilidade de tempo | R02 | Incompatibilidade de horários | Dificuldade em organizar reuniões
+Integrantes com grades horárias muito divergentes | R02 | Incompatibilidade de horários | Dificuldade em organizar reuniões
 Escopo mal definido | R03 | Mudança no escopo | Replanejamento das atividades
+Desmotivação dos integrantes | R04 | Membros desistirem da disciplina | Sobrecarga de trabalho
+Professores e/ou técnicos insatisfeitos | R05 | Greve na Universidade | Mudança no planejamento e interrupção do projeto
