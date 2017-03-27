@@ -109,4 +109,5 @@ Risco | Probab. | Impacto | Prior. | Ação
 R01 | Moderada |  Alto | Média | Prevenir - Realizar treinamentos
 R02 | Alta | Alto | Média | Mitigar - Fixar dia de reunião
 R03 | Moderada | Moderado | Média | Mitigar - Refazer planejamento
-R04
+R04 | Baixa | Muito alto | Média | Mitigar - Redefinir escopo e atividades entre os membros
+R05 | Muita baixa | Muito alto | Baixa | Mitigar - Redefinir cronograma
