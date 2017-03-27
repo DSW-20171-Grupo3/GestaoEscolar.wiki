@@ -79,3 +79,13 @@ Prioridade | intervalo
 Baixa | 1 - 5
 Média | 6 - 15
 Alta | 16 - 25
+
+### 5. Registro dos Riscos
+
+**5.1 Riscos Negativos**
+
+Causa | Risco | Descrição | Impacto
+----- | ---- | ---- | -------
+Inexperiência da equipe | R01 | Dificuldades com a tecnologia de desenvolvimento | Produtividade baixa e atraso nas entregas
+Integrantes com grades horárias muito divergentes e pouca disponibilidade de tempo | R02 | Incompatibilidade de horários | Dificuldade em organizar reuniões
+Escopo mal definido | R03 | Mudança no escopo | Replanejamento das atividades
