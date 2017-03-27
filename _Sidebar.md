@@ -10,11 +10,15 @@
 
 [Glossário](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Glossário)
 
+**Gerência**
+
 [Gerenciamento de Riscos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-de-Risco)
 
 [Gerenciamento de Tempo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-de-Tempo)
 
 [Gerenciamento dos Custos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-dos-Custos)
+
+**Requisitos**
 
 [Engenharia de Requisitos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Engenharia-de-Requisitos)
 
