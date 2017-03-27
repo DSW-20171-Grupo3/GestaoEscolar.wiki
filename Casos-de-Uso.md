@@ -9,8 +9,9 @@ Histórico de Revisão
 ## 1. Visão Geral
 
 <p align="justify">O projeto consistirá em um sistema para a gestão de escolas públicas da rede estadual de educação do Distrito Federal cujo primeiro módulo a ser desenvolvido será um controle de assiduidade de alunos. Neste documento serão especificados os casos de uso definidos para o projeto.</p>
-### 1.1 Registrar presença
 
+### 1.1 Registrar presença
+### 1.1 Registrar presença
 <p align="justify">O usuário logado poderá atribuir uma presença ou falta para um aluno após verificação.</p>
 
 ### 1.2 Acompanhar aluno
