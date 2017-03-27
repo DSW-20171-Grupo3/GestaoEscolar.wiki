@@ -22,6 +22,8 @@
 
 ### Requisitos
 
+> :arrows_counterclockwise: [5W2H](5w2h)
+
 > :arrows_counterclockwise: [Engenharia de Requisitos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Engenharia-de-Requisitos)
 
 ### Modelagem do negócio
