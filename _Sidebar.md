@@ -20,6 +20,8 @@
 
 [Modelo de Domínio](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Modelo-de-Dominio)
 
+[Diagrama de Classes](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-classes)
+
 [Release 1](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Release-1)
 
 [Processo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Processo)
