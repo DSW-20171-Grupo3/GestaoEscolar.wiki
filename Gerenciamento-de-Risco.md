@@ -102,7 +102,7 @@ Alta produtividade da equipe | RP03 | Entregas antes do previsto | Tempo extra p
 
 ### 6. Análise e respostas aos riscos
 
-**Riscos Negativos**
+**6.1 Riscos Negativos**
 
 Risco | Probab. | Impacto | Prior. | Ação 
 ---- | ---- | ---- | ---- | -----
@@ -111,3 +111,11 @@ R02 | Alta | Alto | Média | Mitigar - Fixar dia de reunião
 R03 | Moderada | Moderado | Média | Mitigar - Refazer planejamento
 R04 | Baixa | Muito alto | Média | Mitigar - Redefinir escopo e atividades entre os membros
 R05 | Muita baixa | Muito alto | Baixa | Mitigar - Redefinir cronograma
+
+**6.1 Riscos Positivos**
+
+Risco | Probab. | Impacto | Prior. | Ação 
+---- | ---- | ---- | ---- | -----
+RP01 | Moderada |  Muito Alto | Alta | Continuar sempre motivados com o desenvolvimento do projeto
+RP02 | baixa | Alto | baixa | Verificar onde melhor investir
+RP03 | Baixa | Alto | Média | Continuar comprometimento com os entregáveis do projeto
