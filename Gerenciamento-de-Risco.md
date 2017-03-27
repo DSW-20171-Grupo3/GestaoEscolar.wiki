@@ -15,7 +15,7 @@ Data|Versão|Descrição|Autor
 
 O Plano de Gerenciamento de Riscos descreve como as atividades de gerenciamento dos riscos serão estruturadas e executadas. Isso porque, em um projeto existem diversos riscos, podendo ser tanto riscos negativos quanto positivos, que afetam diretamente escopo, cronograma, custo e qualidade. Assim sendo, este documento tem como objetivo de definir como será mantido os riscos, para em sequência identificá-los e propor ações contra ou a favor.
 
-### 2. Processo de gerenciamento dos riscos
+### 2. Processo de Gerenciamento dos Riscos
 
 O processo de gerenciamento de riscos dá a visão do que será realizado com relação aos riscos.
 
@@ -28,3 +28,10 @@ O processo de gerenciamento de riscos dá a visão do que será realizado com re
 * **Planejar respostas:** Com base na análise feita, é estipulado um conjunto de ações a serem tomadas de acordo com cada risco.
 
 * **Monitorar:** Consiste em controlar os riscos durante o projeto, avaliando as suas causas. Uma prática que pode ser adotada nesta atividade é atribuir pessoas responsáveis por realizar o monitoramento.
+
+### 3. Categoria dos Riscos
+
+* **Técnico:** Requisitos, Tecnologia, Confiabilidade, Usabilidade, Desempenho, Qualidade.
+* **Externo:** Políticas, Infraestrutura, Condições climáticas.
+* **Organizacional:** Dependências do projeto.
+* **Gerencial:** Planejamento, Controle.
