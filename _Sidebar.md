@@ -8,31 +8,31 @@
 
 ### Documentos de Análise
 
-> :white_check_mark: [Documento de Visão](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Documento-de-Vis%C3%A3o)
+> :arrows_counterclockwise: [Documento de Visão](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Documento-de-Vis%C3%A3o)
 
 ### Gerência
 
-> :white_check_mark: [Processo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Processo)
+> :arrows_counterclockwise: [Processo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Processo)
 
-> :white_check_mark: [Gerenciamento de Riscos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-de-Risco)
+> :arrows_counterclockwise: [Gerenciamento de Riscos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-de-Risco)
 
-> :white_check_mark: [Gerenciamento do Tempo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-do-Tempo)
+> :arrows_counterclockwise: [Gerenciamento do Tempo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-do-Tempo)
 
 > :arrows_counterclockwise: [Gerenciamento dos Custos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-dos-Custos)
 
 ### Requisitos
 
-> :arrows_counterclockwise: [5W2H](5w2h)
+> :arrows_counterclockwise: [5W2H](5W2H)
 
 > :arrows_counterclockwise: [Engenharia de Requisitos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Engenharia-de-Requisitos)
 
 ### Modelagem do negócio
 
-> :white_check_mark: [Modelo de Domínio](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Modelo-de-Dominio)
+> :arrows_counterclockwise: [Modelo de Domínio](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Modelo-de-Dominio)
 
-> :white_check_mark: [Diagrama de Classes](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Classes)
+> :arrows_counterclockwise: [Diagrama de Classes](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Classes)
 
-> :white_check_mark: [Diagrama de Casos de Uso](Casos-de-Uso)
+> :arrows_counterclockwise: [Diagrama de Casos de Uso](Casos-de-Uso)
 
 ### Especificação de Casos de Uso
 
@@ -40,6 +40,6 @@
 
 ### Releases
 
-> :white_check_mark: [Release 1](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Release-1)
+> :arrows_counterclockwise: [Release 1](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Release-1)
 
 ### Padrões
