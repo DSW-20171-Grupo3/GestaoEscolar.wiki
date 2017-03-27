@@ -57,5 +57,3 @@ Duas técnicas de elicitação foram utilizadas para realizar a elicitação de 
 ![Modelagem](https://preview.ibb.co/hNL5mF/uml.png)
 
 A modelagem pode ser vista com mais detalhes [aqui](https://preview.ibb.co/hNL5mF/uml.png)
-
-## Análise
