@@ -22,7 +22,10 @@
 
 [Engenharia de Requisitos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Engenharia-de-Requisitos)
 
+**Modelagem do negócio**
+
 [Modelo de Domínio](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Modelo-de-Dominio)
+
 
 [Diagrama de Classes](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-classes)
 
