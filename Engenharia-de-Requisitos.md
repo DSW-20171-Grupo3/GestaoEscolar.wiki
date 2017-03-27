@@ -58,4 +58,6 @@ Duas técnicas de elicitação foram utilizadas para realizar a elicitação de 
 
 * [Modelo de Domínio](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Modelo-de-Dominio)
 
+* [Casos de Uso](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Casos-de-Uso)
+
 ## Análise
