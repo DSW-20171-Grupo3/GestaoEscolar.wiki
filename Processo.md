@@ -5,9 +5,13 @@
 |21/03/2017|1.0|Criação e finalização do documento|Eduardo Brasil|
 
 ## Ciclo
-<p align="justify">O ciclo de vida é a estrutura que contem os processos,tarefas e atividades que contemplam o desenvolvimento de software, abrangendo o ciclo de vida do sistema, incluindo desde a definição de requisitos até o termino do seu desenvolvimento.</p>
+<p align="justify">O ciclo de vida é a estrutura que contem os processos, tarefas e atividades que contemplam o desenvolvimento de software, abrangendo o ciclo de vida do sistema, incluindo desde a definição de requisitos até o termino do seu desenvolvimento.</p>
 
-O modelo utilizado no desenvolvimento deste sistema será o AUP.
+<p align="justify">O modelo utilizado no desenvolvimento deste sistema será o Agile Unified Process (AUP). Ele é uma versão simplificada do Rational Unified Process (RUP) e ele descreve uma abordagem simples e fácil para entender para desenvolver aplicações de software usando técnicas ágeis e conceitos que ainda são considerados verdadeiros do RUP.</p>
+
+<p align="justify">Segue abaixo a imagem do ciclo de vida do AUP</p>
+
+![Ciclo de Vida AUP](http://www.ambysoft.com/artwork/lifecycleAgileUP.gif)
 
 ## Metodologia
 
@@ -43,7 +47,7 @@ Imagem retirada do site DevMedia.com
 O sistema será desenvolvido em 4 iterações e cada iteração irá conter os seguintes artefatos que serão evoluidos a cada iteração.
 
 * Plano de Iteração
-* Modelo de Dominio
+* Modelo de Domínio
 * Diagrama de Classes
 * Diagrama de Casos de Uso
 * Diagrama de Sequência de Sistema
