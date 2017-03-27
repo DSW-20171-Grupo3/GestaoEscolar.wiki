@@ -12,6 +12,8 @@
 
 **Gerência**
 
+[Processo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Processo)
+
 [Gerenciamento de Riscos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-de-Risco)
 
 [Gerenciamento de Tempo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-de-Tempo)
@@ -29,10 +31,12 @@
 
 [Diagrama de Classes](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Classes)
 
+**Releases**
+
 [Release 1](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Release-1)
 
-[Processo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Processo)
 
-**Documentos de Projeto**
+
+
 
 **Padrões**
