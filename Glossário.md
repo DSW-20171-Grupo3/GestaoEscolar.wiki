@@ -15,8 +15,11 @@ Data|Versão|Descrição|Autor
 Termo|Descrição
 -----|------
 |CEF|Centro de ensino Fundamental
-|DICEL  | Diário de classe eletronico
+|DICEL  | Diário de classe eletrônico
 |SMS| Short Message Service
 |PO| Product Owner
 |SM| Scrum Master 
 |ER| Engenharia de requisitos
+|Frequência | Definida pelos dias em que o aluno estará presente na escola.
+| GDF | Governo do Distrito Federal
+
