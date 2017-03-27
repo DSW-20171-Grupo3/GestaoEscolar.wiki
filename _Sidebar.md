@@ -4,13 +4,15 @@
 
 [Organização](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Organiza%C3%A7%C3%A3o)
 
+[Glossário](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Glossário)
+
 **Documentos de Análise**
 
 [Documento de Visão](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Documento-de-Vis%C3%A3o)
 
-[Glossário](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Glossário)
-
 **Gerência**
+
+[Processo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Processo)
 
 [Gerenciamento de Riscos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-de-Risco)
 
@@ -29,10 +31,12 @@
 
 [Diagrama de Classes](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Classes)
 
+**Releases**
+
 [Release 1](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Release-1)
 
-[Processo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Processo)
 
-**Documentos de Projeto**
+
+
 
 **Padrões**
