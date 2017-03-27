@@ -15,6 +15,8 @@ Data|Versão|Descrição|Autor
 
 O Plano de Gerenciamento de Riscos descreve como as atividades de gerenciamento dos riscos serão estruturadas e executadas. Isso porque, em um projeto existem diversos riscos, podendo ser tanto riscos negativos quanto positivos, que afetam diretamente escopo, cronograma, custo e qualidade. Assim sendo, este documento tem como objetivo de definir como será mantido os riscos, para em sequência identificá-los e propor ações contra ou a favor.
 
+---
+
 ### 2. Processo de Gerenciamento dos Riscos
 
 O processo de gerenciamento de riscos dá a visão do que será realizado com relação aos riscos.
@@ -29,12 +31,16 @@ O processo de gerenciamento de riscos dá a visão do que será realizado com re
 
 * **Monitorar:** Consiste em controlar os riscos durante o projeto, avaliando as suas causas. Uma prática que pode ser adotada nesta atividade é atribuir pessoas responsáveis por realizar o monitoramento.
 
+---
+
 ### 3. Categoria dos Riscos
 
 * **Técnico:** Requisitos, Tecnologia, Confiabilidade, Usabilidade, Desempenho, Qualidade.
 * **Externo:** Políticas, Infraestrutura, Condições climáticas.
 * **Organizacional:** Dependências do projeto.
 * **Gerencial:** Planejamento, Controle.
+
+---
 
 ### 4. Definições de Probabilidade, Impacto dos Riscos e Matriz de Probabilidade e Impacto
 
@@ -80,6 +86,8 @@ Baixa | 1 - 5
 Média | 6 - 15
 Alta | 16 - 25
 
+---
+
 ### 5. Registro dos Riscos
 
 **5.1 Riscos Negativos**
@@ -100,6 +108,8 @@ Motivação com o projeto | RP01 | Interesse do cliente evoluir o projeto | Cont
 Visão de mercado para o produto | RP02 | Investimento financeiro no produto | Desenvolvimento de novas funcionalidades
 Alta produtividade da equipe | RP03 | Entregas antes do previsto | Tempo extra para revisar artefatos, melhorar código
 
+---
+
 ### 6. Análise e respostas aos riscos
 
 **6.1 Riscos Negativos**
@@ -112,7 +122,7 @@ R03 | Moderada | Moderado | Média | Mitigar - Refazer planejamento
 R04 | Baixa | Muito alto | Média | Mitigar - Redefinir escopo e atividades entre os membros
 R05 | Muita baixa | Muito alto | Baixa | Mitigar - Redefinir cronograma
 
-**6.1 Riscos Positivos**
+**6.2 Riscos Positivos**
 
 Risco | Probab. | Impacto | Prior. | Ação 
 ---- | ---- | ---- | ---- | -----
