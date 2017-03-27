@@ -91,3 +91,11 @@ Integrantes com grades horárias muito divergentes | R02 | Incompatibilidade de 
 Escopo mal definido | R03 | Mudança no escopo | Replanejamento das atividades
 Desmotivação dos integrantes | R04 | Membros desistirem da disciplina | Sobrecarga de trabalho
 Professores e/ou técnicos insatisfeitos | R05 | Greve na Universidade | Mudança no planejamento e interrupção do projeto
+
+**5.2 Riscos Positivos**
+
+Causa | Risco | Descrição | Impacto
+---- | ---- | ---- | ----
+Motivação com o projeto | RP01 | Interesse do cliente evoluir o projeto | Continuidade do projeto
+Visão de mercado para o produto | RP02 | Investimento financeiro no produto | Desenvolvimento de novas funcionalidades
+Alta produtividade da equipe | RP03 | Entregas antes do previsto | Tempo extra para revisar artefatos, melhorar código
