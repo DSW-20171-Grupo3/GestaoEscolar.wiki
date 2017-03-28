@@ -7,12 +7,12 @@
 
 #### Objetivos de alto nível
 
->> Atualização e especificação do Modelo de Domínio
->> Criação de plano de veriicação e validação
->> Organização e cronograma para projeto Gestão Escolar
->> Modelagem NFR
->> Diagrama de caso de uso
->> Especificação de caso de uso
+* Atualização e especificação do Modelo de Domínio
+* Criação de plano de veriicação e validação
+* Organização e cronograma para projeto Gestão Escolar
+* Modelagem NFR
+* Diagrama de caso de uso
+* Especificação de caso de uso
 
 #### Item de trabalho
 Disponivel em:[Board do projeto]() 
