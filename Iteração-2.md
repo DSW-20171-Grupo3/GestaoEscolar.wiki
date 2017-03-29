@@ -3,7 +3,7 @@
 #### Gerentes da iteração: Matheus Mello e Willian Gulgielmin
 
 ### Data de início: 27/03/2017
-### Data de fim: 13/04/2016
+### Data de fim: 10/04/2016
 
 #### Objetivos de alto nível
 
