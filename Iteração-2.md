@@ -14,7 +14,11 @@
 * Diagrama de caso de uso
 * Especificação de caso de uso
 
-#### Item de trabalho (Todas as atividades propostas para a iteração)
+
+#### Mudanças solicitadas
+
+#### Débitos
+
 
 
 Disponivel em:[Board do projeto](https://github.com/orgs/DSW-20171-Grupo3/projects/1) 
