@@ -7,13 +7,15 @@
 
 #### Objetivos de alto nível
 
-* Atualização e especificação do Modelo de Domínio
-* Criação de plano de veriicação e validação
+* Modelo de Domínio
+* Veriicação e Validação
 * Organização e cronograma para projeto Gestão Escolar
 * Modelagem NFR
 * Diagrama de caso de uso
 * Especificação de caso de uso
 
-#### Item de trabalho
+#### Item de trabalho (Todas as atividades propostas para a iteração)
+
+
 Disponivel em:[Board do projeto](https://github.com/orgs/DSW-20171-Grupo3/projects/1) 
 
