@@ -24,6 +24,7 @@
 * Modelagem NFR
 * Diagrama de caso de uso
 * Especificação de caso de uso
+* Criação e configuração de ambiente de desenvolvimento
 
 
 #### Mudanças solicitadas
