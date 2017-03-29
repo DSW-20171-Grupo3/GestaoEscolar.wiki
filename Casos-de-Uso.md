@@ -22,4 +22,4 @@ Histórico de Revisão
 <p align="justify">Um usuário especial (diretor, coordenador, dono) deve adicionar ou remover um aluno.</p>
 
 ### 1.4 Diagrama de caso de uso
-![Diagrama de Casos de Uso Gestão Escolar](http://imgur.com/a/SsRA1)
+![](http://i.imgur.com/UI2ForB.jpg)
