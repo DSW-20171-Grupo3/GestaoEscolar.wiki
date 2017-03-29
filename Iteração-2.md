@@ -1,9 +1,20 @@
 ### 2ª Iteração
 
-#### Gerentes da iteração: Matheus Mello e Willian Gulgielmin
-
 ### Data de início: 27/03/2017
 ### Data de fim: 10/04/2016
+
+#### Gerentes da iteração: Matheus Mello e Willian Gulgielmin
+
+#### Tabela de revisão de atividades para a sprint
+
+| Executor | Revisor | 
+|:----:|:------:|
+|Anderson|Eduardo|
+|Eduardo|Isaac|
+|Isaac|João|
+|João |Matheus|
+|Matheus| Rudmar|
+|Willian | Anderson|
 
 #### Objetivos de alto nível
 
