@@ -30,7 +30,7 @@
 
 > :arrows_counterclockwise: [Modelo de Domínio](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Modelo-de-Dominio)
 
-> :white_check_mark: [Diagrama de Classes](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Classes)
+> :arrows_counterclockwise: [Diagrama de Classes](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Classes)
 
 > :arrows_counterclockwise: [Diagrama de Casos de Uso](Casos-de-Uso)
 
