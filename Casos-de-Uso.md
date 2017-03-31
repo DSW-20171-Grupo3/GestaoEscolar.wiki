@@ -23,3 +23,4 @@ Histórico de Revisão
 
 ### 1.4 Diagrama de caso de uso
 ![](http://i.imgur.com/UI2ForB.jpg)
+![](http://i.imgur.com/SRw4FVz.jpg)
