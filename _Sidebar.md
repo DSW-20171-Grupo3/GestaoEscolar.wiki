@@ -20,6 +20,10 @@
 
 > :arrows_counterclockwise: [Gerenciamento dos Custos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-dos-Custos)
 
+> :arrows_counterclockwise: [Gerenciamento de Configuração de Software](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software
+)
+
+
 ### Requisitos
 
 > :arrows_counterclockwise: [5W2H](5W2H)
