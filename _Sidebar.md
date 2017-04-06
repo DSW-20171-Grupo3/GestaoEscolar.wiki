@@ -40,7 +40,7 @@
 
 ### Especificação de Casos de Uso
 
-> :ballot_box_with_check: [UC01]()
+> :ballot_box_with_check: [UC01](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC01)
 
 ### Releases
 
