@@ -41,11 +41,17 @@
 ### Especificação de Casos de Uso
 
 > :ballot_box_with_check: [UC01](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC01)
+
 > :ballot_box_with_check: [UC02](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC02)
+
 > :ballot_box_with_check: [UC03](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC03)
+
 > :ballot_box_with_check: [UC04](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC04)
+
 > :ballot_box_with_check: [UC05](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC05)
+
 > :ballot_box_with_check: [UC06](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC06)
+
 > :ballot_box_with_check: [UC07](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC07)
 
 ### Releases
