@@ -54,6 +54,8 @@
 
 > :arrows_counterclockwise: [UC07](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC07)
 
+> :arrows_counterclockwise: [UC08](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC08)
+
 ### Releases
 
 > :arrows_counterclockwise: [Release 1](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Release-1)
