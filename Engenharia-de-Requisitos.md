@@ -4,6 +4,7 @@
 |:----:|:------:|:---------:|:-----:|
 |21/03/2017|1.0|Criação do documento|João Pedro|
 |27/03/2017|1.1|Atualização do Documento|Matheus Mello|
+|09/04/2017|1.2|Verificação e Validação|Anderson Silva|
 
 
 ---
@@ -63,3 +64,35 @@ Duas técnicas de elicitação foram utilizadas para realizar a elicitação de 
 * [Casos de Uso](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Casos-de-Uso)
 
 ## Análise
+
+## Verificação e Validação
+
+At prespecified times and as needed, overall progress towards achievement of the stated objectives
+and satisfaction of stakeholder (user and customer)requirements should be evaluated. Similarly,
+assessments of the effectiveness of the softwareprocess, the personnel involved, and the tools and
+methods employed should also be undertaken regularly and as determined by circumstances.
+
+Because achieving stakeholder satisfaction is a principal goal of the software engineering
+manager, progress towards this goal should be assessed periodically. Progress should be
+assessed on achievement of major project milestones (for example, completion of software
+design architecture or completion of a software technical review), or upon completion of
+an iterative development cycle that results in a product increment. Variances from software
+requirements should be identified and appropriate actions should be taken.
+
+As in the control process activity above, software configuration control and software configuration management
+procedures should be followed, decisions documented and communicated to all relevant parties,
+plans revisited and revised where necessary, and relevant data recorded.
+Periodic performance reviews for project personnel can provide insights as to the likelihood
+of adherence to plans and processes as well as possible areas of difficulty (for example, team
+member conflicts). The various methods, tools, and techniques employed should be evaluated for
+their effectiveness and appropriateness, and the process being used by the project should also be
+systematically and periodically assessed for relevance, utility, and efficacy in the project context.
+Where appropriate, changes should be made and managed.(Guide to the Software Engineering Body of Knowledge Version 3.0, 2004, capítulo 7 item 4: Review and Evaluation)
+
+O projeto deve satisfazer as necessidades dos stakeholders, o principal stakeholder do Gestão Escolar é o diretor da escola o desenvolvimento vai estar focado nas suas necessidades e a priorização das features vai refletir essa característica. 
+
+Em nosso processo (https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Processo) definimos que toda iteração passa por um estágio de validação. Essa validação deve ser feita junto ao diretor, e a implementação do caso de uso só termina quando é validada com o diretor. O mesmo deve utilizar o software e validar se atende as suas necessidades. Vale lembrar que os requisitos não funcionais são levados em consideração no desenvolvimento de cada caso de uso. 
+
+Para verificar a eficiência da equipe e possíveis gargalos no desenvolvimento do software, utilizaremos a estiva velocity, que nos proporciona uma maior visão do desenvolvimento como um todo, e não apenas referentes a respectiva iteração. Podemos assim, acompanhar e verificar caso gargalos no desenvolvimento sejam encontrados e tomar as decisões cabíveis para remediar a situação.  
+
+
