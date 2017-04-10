@@ -67,6 +67,8 @@ Duas técnicas de elicitação foram utilizadas para realizar a elicitação de 
 
 ## Verificação e Validação
 
+O  SWEBOK define verificação e validação como... 
+
 At prespecified times and as needed, overall progress towards achievement of the stated objectives
 and satisfaction of stakeholder (user and customer)requirements should be evaluated. Similarly,
 assessments of the effectiveness of the softwareprocess, the personnel involved, and the tools and
