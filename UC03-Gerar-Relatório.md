@@ -11,7 +11,6 @@
 3. [Requisitos Especiais](#section3)
 4. [Condições Prévias](#section4)
 5. [Condições Posteriores](#section5)
-6. [Pontos de Extensão](#section6)
 
 ## UC03 - Gerar Relatório
 
