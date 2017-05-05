@@ -20,13 +20,13 @@
 
 #### 1.1 Breve descrição
 
-Gerar relatório com as informaçoes do aluno e sua frequencia.
+Este caso de uso é responsável por gerar um relatorio com informações do aluno como nome, matricula entre outros assim como a frequencia do aluno.
 
 <a name='section2'></a>
 ### 2. Fluxo de Eventos
 
 #### 2.1 Fluxo Básico
-Após o gestor selecionar o aluno que deseja obter a frequencia será exibido uma opção para exportar o retório em dois formatos distintos que contem os dados referentes aquele aluno, tais como: matrícula, ano letivo, nome do aluno, série, turma, sala, se é bolsista, data e hora e tipo de registro (entrada ou saída), e frequencia
+Após o gestor selecionar o aluno que deseja obter a frequencia será exibido uma opção para exportar o retório em dois formatos distintos que contem os dados referentes aquele aluno, tais como: matrícula, ano letivo, nome do aluno, série, turma, sala, se é bolsista, data e hora e tipo de registro (entrada ou saída), e frequencia.
 
 #### 2.2 Fluxos Alternativos
 
@@ -44,10 +44,10 @@ O sistema deve oferecer exportar o relatório de formas destintas cabendo ao usu
 ### 4. Condições Prévias
 
 #### 4.1 Condição Prévia 1
-Ter um gestor ou responsável logado no sistema.
+Ter um gestor ou responsável logado no sistema .
  
 <a name='section5'></a>
 ### 5. Condições Posteriores
 
 #### 5.1 Condição Posterior 1
-Após exportar o relatório será questionado se o procedimento da geração do mesmo foi realizado com sucesso.
+Após exportar o relatório será aberto um box com informando que o relatorio foi exportado com sucesso, ao usuario confirmar esta informação o caso de uso é encerrado.
