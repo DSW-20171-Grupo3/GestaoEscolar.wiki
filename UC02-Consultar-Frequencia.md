@@ -42,10 +42,10 @@ O Gestor ou responsável logado poderá realizar a consulta da frequencia do alu
 ### 4. Condições Prévias
 
 #### 4.1 Aluno cadastrado no sistema
-O Gestor deve estar cadastrado no sistema para que consiga consultar o relatorio de frequência seja registrada.
+O Gestor deve esta cadastrado no sistema para que consiga consultar o relatorio de frequência seja registrada.
 
 #### 4.2 Usuário logado no sistema
-O usuário deve estar logado no sistema como gestor ou responsável para poder realizar a consulta de frequência do aluno.
+O usuário deve esta logado no sistema como gestor ou responsável para poder realizar a consulta de frequência do aluno.
 
 <a name='section5'></a>
 ### 5. Condições Posteriores
