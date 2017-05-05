@@ -40,11 +40,11 @@
 
 ### Especificação de Casos de Uso
 
-> :arrows_counterclockwise: [UC01](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC01)
+> :arrows_counterclockwise: [UC01](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC01-Registrar-frequ%C3%AAncia)
 
-> :arrows_counterclockwise: [UC02](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC02)
+> :arrows_counterclockwise: [UC02](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC02-Consultar-Frequencia)
 
-> :arrows_counterclockwise: [UC03](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC03)
+> :arrows_counterclockwise: [UC03](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC03-Gerar-Relat%C3%B3rio)
 
 > :arrows_counterclockwise: [UC04](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC04)
 
