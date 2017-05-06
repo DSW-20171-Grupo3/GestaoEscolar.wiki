@@ -4,8 +4,12 @@
 |:----:|:------:|:---------:|:-----:|
 |27/03/2017|1.0|Criação do documento|Matheus Mello|
 |30/03/2017|1.1|Atualização do documento|João Pedro|
+|05/05/2017|1.1|Atualização do documento|Eduardo Brasil|
 
 ---
+## Versão 1.1.1
+
+![Diagrama de classe](http://oi66.tinypic.com/2lkdxxe.jpg)
 
 ## Versão 1.1
 
