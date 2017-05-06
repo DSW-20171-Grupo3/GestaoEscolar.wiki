@@ -12,7 +12,7 @@
 4. [Condições Prévias](#section4)
 5. [Condições Posteriores](#section5)
 
-## UC01 - Consultar frequência
+## UC02 - Consultar frequência
 
 <a name='section1'></a>
 ### 1. Consultar frequência
