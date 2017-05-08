@@ -11,7 +11,7 @@
 ---
 ## Versão 1.1.2
 
-![Diagrama de classe](http://imgur.com/a/cJFVz)
+![Diagrama de classe 1.1.2](http://imgur.com/P9AM35s.png)
 
 ## Versão 1.1.1
 
