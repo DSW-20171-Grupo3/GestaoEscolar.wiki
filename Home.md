@@ -13,7 +13,6 @@
 | Matheus Mello | [mat.mello93@gmail.com](mailto:mat.mello93@gmail.com) | [@matmello](https://github.com/matmello)|
 | Rudmar Junior | [rudmar_junior@hotmail.com](mailto:rudmar_junior@hotmail.com) | [@Rudmar](https://github.com/Rudmar) |
 | William Gulgielmin | [gulgielmin.w@gmail.com](mailto:gulgielmin.w@gmail.com) | [@gulgis](https://github.com/gulgis) |
-| Matheus Mello | [mat.mello93@gmail.com](mailto:mat.mello93@gmail.com) | [@matmello](https://github.com/matmello) |
 
 ## Colaboradores
 
