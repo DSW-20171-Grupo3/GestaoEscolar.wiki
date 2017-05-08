@@ -5,8 +5,14 @@
 |27/03/2017|1.0|Criação do documento|Matheus Mello|
 |30/03/2017|1.1|Atualização do documento|João Pedro|
 |05/05/2017|1.1|Atualização do documento|Eduardo Brasil|
+|08/05/2017|1.2|Atualização do documento|Anderson Silva|
+
 
 ---
+## Versão 1.1.2
+
+![Diagrama de classe](http://imgur.com/a/cJFVz)
+
 ## Versão 1.1.1
 
 ![Diagrama de classe](http://oi66.tinypic.com/2lkdxxe.jpg)
