@@ -38,6 +38,8 @@
 
 > :arrows_counterclockwise: [Diagrama de Casos de Uso](Casos-de-Uso)
 
+> :arrows_counterclockwise: [Diagrama de Sequências](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Sequencia)
+
 ### Especificação de Casos de Uso
 
 > :arrows_counterclockwise: [UC01](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC01-Registrar-frequ%C3%AAncia)
