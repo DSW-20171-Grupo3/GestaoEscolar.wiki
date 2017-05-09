@@ -52,14 +52,6 @@
 
 > :arrows_counterclockwise: [UC03](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC03-Gerar-Relat%C3%B3rio)
 
-> :arrows_counterclockwise: [UC04](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC04)
-
-> :arrows_counterclockwise: [UC05](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC05)
-
-> :arrows_counterclockwise: [UC06](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC06)
-
-> :arrows_counterclockwise: [UC07](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC07)
-
 ### Releases
 
 > :arrows_counterclockwise: [Release 1](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Release-1)
