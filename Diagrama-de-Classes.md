@@ -6,9 +6,13 @@
 |30/03/2017|1.1|Atualização do documento|João Pedro|
 |05/05/2017|1.1|Atualização do documento|Eduardo Brasil|
 |08/05/2017|1.2|Atualização do documento|Anderson Silva|
-
+|10/05/2017|1.3|Atualização do documento|Anderson Silva|
 
 ---
+## Versão 1.1.3
+
+![Diagrama de classe 1.1.3](http://imgur.com/jWonIIy.png)
+
 ## Versão 1.1.2
 
 ![Diagrama de classe 1.1.2](http://imgur.com/P9AM35s.png)
