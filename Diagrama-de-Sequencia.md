@@ -5,5 +5,8 @@
 |08/05/2017|1.0|Criação do diagrama|Anderson Silva|
 
 # Versão 1.0
+## Registrar Falta
+![Diagrama De Sequências](http://i.imgur.com/FDdV5w2.jpg)  
 
-![Diagrama De Sequências](http://imgur.com/FowmzYi.png)
+## Registrar Presença
+![Diagrama De Sequências](http://i.imgur.com/FczPVXQ.jpg)
