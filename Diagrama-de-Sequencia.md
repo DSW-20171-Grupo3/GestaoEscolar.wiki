@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |08/05/2017|1.0|Criação do diagrama|Anderson Silva|
+|10/05/2017|1.1|Diagrama de falta e de presença|Rudmar Rodrigues|
 
 # Versão 1.0
 ## Registrar Falta
