@@ -7,6 +7,11 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 26/03/2017|1.0| Criação e modelagem do modelo de domínio | Willian Gulgielmin
 10/04/2017|1.1| Atualização do modelo de domínio| Isaac Borges
+12/05/2017|1.2| Atualização e correções | Anderson Silva
+
+### **Versão 1.2**
+
+![Modelo](http://imgur.com/ze43RP8.png)
 
 ### **Versão 1.1**
 
