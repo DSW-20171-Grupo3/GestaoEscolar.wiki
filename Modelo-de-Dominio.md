@@ -11,7 +11,7 @@ Data|Versão|Descrição|Autor
 
 ### **Versão 1.2**
 
-![Modelo](http://imgur.com/ze43RP8.png)
+![Modelo](http://imgur.com/jxmpECG.png)
 
 ### **Versão 1.1**
 
