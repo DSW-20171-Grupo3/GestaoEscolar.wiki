@@ -55,14 +55,17 @@ William Gulgielmin|Agile Modeler, Gerente de Configuração, Escritor técnico, 
 O sistema deverá conter os seguintes artefatos.
 
 * Documento de Visão
-* Documento de Arquitetura de Software
-* Plano de Desenvolvimento de Software
-* Plano de Gerência e Configuração
-* Regras de Negócio
-* Especificação Suplementar
-* Glossário
-* Modelo de Domínio
+* Casos de uso  
 * Diagrama de Classes
-* Diagrama de Atores
-* Diagrama de Casos de Uso
-* Modelos de banco de dados
+* Diagrama de Sequência
+* Documento de Visão
+* Engenharia de Requisitos
+* Especificação de Cenários
+* Especificação Suplementar
+* Gerenciamento de Risco
+* Gerenciamento de Tempo
+* Glossário
+* Plano de Gerenciamento de Configuração de Software
+* Plano de Iteração
+* Processo
+* Regras de Negócio
