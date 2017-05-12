@@ -29,7 +29,7 @@ Este caso de uso é responsável por gerar um relatorio com informações do alu
 
 2- O sistema apresenta um box para a inserção do nome e matricula do aluno.
 
-3- O usuario insere o nome e a matricula do aluno e seleciona buscar.
+3- O usuário insere o nome e a matricula do aluno e seleciona buscar.
 
 4- O sistema retorna para o usuário as informações do aluno.
 
@@ -41,13 +41,19 @@ Este caso de uso é responsável por gerar um relatorio com informações do alu
 
 8- O sistema exporta o relatório no formato desejado pelo usuário.
 
-Após o gestor selecionar o aluno que deseja obter a frequencia será exibido uma opção para exportar o retório em dois formatos distintos que contem os dados referentes aquele aluno, tais como: matrícula, ano letivo, nome do aluno, série, turma, sala, se é bolsista, data e hora e tipo de registro (entrada ou saída), e frequencia.
-
 #### 2.2 Fluxos Alternativos
 
 ##### 2.2.1 Fluxo Alternativo 1
 
-Após o Responsável selecionar o aluno associado ao seu cadastro será exibido  uma opção para exportar o retório em dois formatos distintos que contem os dados referentes aquele aluno, tais como: nome do aluno, série, turma, sala e informações sobre a frequencia do mesmo.
+1- O Usuario solicita consultar um aluno.
+
+2- O sistema apresenta um box para a inserção do nome e matricula do aluno.
+
+3- O usuario insere o nome e a matricula do aluno e seleciona buscar.
+
+4- O sistema não encontra os dados sobre o aluno
+
+5- O sistema retorna para a tela de consulta
 
 <a name='section3'></a>
 ### 3. Requisitos Especiais
