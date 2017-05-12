@@ -4,6 +4,7 @@ Histórico de Revisão
 |------------|--------|-------------|--------|
 | 26/03/2017 | 1.0    | Estrutura do documento     | Rudmar Rodrigues |
 | 11/05/2017 | 1.1    | Atualização do documento   | Anderson Silva |
+| 12/05/2017 | 1.2    | Atualização do documento   | Rudmar Rodrigues |
 
 ---
 
@@ -26,3 +27,5 @@ Histórico de Revisão
 ![](http://i.imgur.com/SRw4FVz.jpg)
 # Versão 1.1
 ![](http://imgur.com/2pZM2Ee.jpg)
+# Versão 1.2
+![](http://i.imgur.com/hJURgW3.jpg)
