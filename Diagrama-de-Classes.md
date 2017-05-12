@@ -7,8 +7,14 @@
 |05/05/2017|1.1|Atualização do documento|Eduardo Brasil|
 |08/05/2017|1.2|Atualização do documento|Anderson Silva|
 |10/05/2017|1.3|Atualização do documento|Anderson Silva|
+|12/05/2017|1.4|Atualização do documento|Anderson Silva|
+
 
 ---
+## Versão 1.1.4
+
+![Diagrama de classe 1.1.4](http://imgur.com/S4j4ecP.png)
+
 ## Versão 1.1.3
 
 ![Diagrama de classe 1.1.3](http://imgur.com/jWonIIy.png)
