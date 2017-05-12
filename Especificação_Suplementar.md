@@ -40,6 +40,11 @@ O usuário deve poder acessar o site e intuitivamente ter acesso a presença
 
 2- O sistema não poderá perder dados dos alunos em hipótese alguma.
 
+3- O sistema deve ter a capacidade para registrar a presença localmente em caso de queda de rede, e posteriormente, atualizar o sistema com as informações locais.
+
+4- O sistema deve suportar os pais cadastrados, os empregados do colégio e o diretor
+ao mesmo tempo consultando o banco de dados.
+
 # 5. Desempenho
 1- O sistema terá um tempo médio de resposta de 15 segundos.
 
