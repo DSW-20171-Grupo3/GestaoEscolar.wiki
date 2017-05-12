@@ -42,10 +42,9 @@ Pessoa|Papel
 ------------ | -------------|
 Anderson Silva|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Eduardo Brasil|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
-Isaac Borges|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 João Pedro|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Rudmar Junior|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
-William Gulgielmin|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
+Matheus Mello|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 
 
 ##  Artefatos
