@@ -24,7 +24,17 @@ O Gestor ou responsável logado poderá realizar a consulta da frequencia do alu
 ### 2. Fluxo de Eventos
 
 #### 2.1 Fluxo Básico
-<p align="justify"> O Gestor ira efetuar o login no sistema, logo apos a autenticação no sistema, ele poderá digitar o nome ou a matricula do aluno na interface do sistema. o sistema irá retornar para o gestor um relatório com as informações a cerca da frequencia do aluno pesquisado.</p>
+<p align="justify"> 
+1- O Usuario solicita consultar frequencia.
+
+2- O sistema apresenta um box para a inserção do nome e matricula do aluno.
+
+3- O usuario insere o nome e a matricula do aluno e seleciona buscar.
+
+4- O sistema valida e apresenta os resultados da consulta.
+
+5- O sistema apresenta opção de concluir a consulta.
+</p>
 
 #### 2.2 Fluxos Alternativos
 
