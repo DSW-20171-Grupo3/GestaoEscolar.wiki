@@ -4,6 +4,12 @@
 |:----:|:------:|:---------:|:-----:|
 |08/05/2017|1.0|Criação do diagrama|Anderson Silva|
 |10/05/2017|1.1|Diagrama de falta e de presença|Rudmar Rodrigues|
+|11/05/2017|1.2|Registrar frequencia
+
+# Versão 1.1
+## Registrar Frequencia
+![Diagrama de Sequencia](http://i.imgur.com/znxbd62.png)
+
 
 # Versão 1.0
 ## Registrar Falta
