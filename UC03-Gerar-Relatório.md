@@ -25,6 +25,22 @@ Este caso de uso é responsável por gerar um relatorio com informações do alu
 ### 2. Fluxo de Eventos
 
 #### 2.1 Fluxo Básico
+1- O usuário solicita consultar um aluno.
+
+2- O sistema apresenta um box para a inserção do nome e matricula do aluno.
+
+3- O usuario insere o nome e a matricula do aluno e seleciona buscar.
+
+4- O sistema retorna para o usuário as informações do aluno.
+
+5- O usuário seleciona o mês que deseja obter o relatório.
+
+6- O sistema retorna para o usuário o relatório do aluno.
+
+7- O usuário seleciona se deseja obter o relatório em PDF ou DOC.
+
+8- O sistema exporta o relatório no formato desejado pelo usuário.
+
 Após o gestor selecionar o aluno que deseja obter a frequencia será exibido uma opção para exportar o retório em dois formatos distintos que contem os dados referentes aquele aluno, tais como: matrícula, ano letivo, nome do aluno, série, turma, sala, se é bolsista, data e hora e tipo de registro (entrada ou saída), e frequencia.
 
 #### 2.2 Fluxos Alternativos
