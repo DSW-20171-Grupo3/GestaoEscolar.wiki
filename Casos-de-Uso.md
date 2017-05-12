@@ -22,5 +22,7 @@ Histórico de Revisão
 
 
 ### 1.8 Diagrama de caso de uso
-![# Versão 1.0](http://i.imgur.com/SRw4FVz.jpg)
-![# Versão 1.1](http://imgur.com/2pZM2Ee.jpg)
+# Versão 1.0
+![](http://i.imgur.com/SRw4FVz.jpg)
+# Versão 1.1
+![](http://imgur.com/2pZM2Ee.jpg)
