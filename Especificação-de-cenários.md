@@ -1,4 +1,7 @@
 # Especificação de cenários
+| Data  |Versão| Descrição | Autor |
+| ------------- | ------------- | ------------- | ------------- | 
+| 12/05/2017 | 1.0 | Criação do documento | Rudmar Rodrigues |
 
 **************
 ## Cenário 001
