@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |06/04/2017|1.0|Criação do documento|João Pedro|
+|11/05/2017|1.0|Refatorando texto UC |Eduardo|
 
 ## Índice
 
@@ -24,12 +25,33 @@ O usuário logado poderá realizar o registro da entrada ou saída do aluno na e
 ### 2. Fluxo de Eventos
 
 #### 2.1 Fluxo Básico
-<p align="justify"> O usuário registrará a entrada do aluno na escola lendo o código de barras da carteira estudantil do aluno ou digitando a matrícula do aluno na interface do sistema. O sistema registrará a matrícula do aluno, a data e o horário da entrada desse aluno em uma tabela do banco de dados. Para o valor do horário de saída, será atribuído o horário de saída usual do turno em que o aluno estuda. </p>
+<p align="justify"> 1- O usuário registrará a entrada na escola.
+
+2- o sistema lê o código de barras da carteira estudantil
+
+3- o sistema registra a presença do aluno com a data e o horario de entrada e o turno.
+
+4- o sistema lê o codigo de barras da carteira estudantil
+
+5- o sistema registra a saida do aluno com a data e o horario de saida e o turno.
+
+6- o sistema registra a frequencia do aluno
+
 
 #### 2.2 Fluxos Alternativos
 
 ##### 2.2.1 Fluxo Alternativo 1
-<p align="justify"> Caso o aluno seja liberado mais cedo que o horário usual do seu turno, o usuário registrará a saída do aluno da escola lendo o código de barras da carteira estudantil do aluno ou digitando a matrícula do aluno na interface do sistema. O sistema alterará o registro do horário de saída para o horário real de saída deste aluno. </p>
+<p align="justify"> 1- O usuário registrará a entrada na escola.
+
+2- o gestor insere a matricula do aluno na interface do sistema.
+
+3- o sistema registra a presença do aluno com a data e o horario de entrada e o turno.
+
+4- o gestor insere a matricula do aluno na interface do sistema.
+
+5- o sistema registra a saida do aluno com a data e o horario de saida e o turno.
+
+6- o sistema registra a frequencia do aluno </p>
 
 <a name='section3'></a>
 ### 3. Requisitos Especiais
@@ -44,7 +66,7 @@ O usuário logado poderá realizar o registro da entrada ou saída do aluno na e
 O aluno deve estar cadastrado no sistema para que a sua frequência seja registrada.
 
 #### 4.2 Usuário logado no sistema
-O usuário deve estar logado no sistema como porteiro ou gestor para poder realizar o registro de frequência do aluno.
+O usuário deve estar logado no sistema como  gestor para poder realizar o registro de frequência do aluno.
 
 <a name='section5'></a>
 ### 5. Condições Posteriores
