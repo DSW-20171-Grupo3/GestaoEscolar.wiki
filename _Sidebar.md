@@ -59,3 +59,5 @@
 > :arrows_counterclockwise: [Release 1](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Release-1)
 
 ### Padrões
+
+> :arrows_counterclockwise: [Padrões](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/padrões)
