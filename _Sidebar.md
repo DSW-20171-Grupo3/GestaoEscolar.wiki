@@ -34,7 +34,7 @@
 
 > :arrows_counterclockwise: [Engenharia de Requisitos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Engenharia-de-Requisitos)
 
-> :arrows_counterclockwise: [Especificação Suplementar](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Especifica%C3%A7%C3%A3o_Suplementar)
+> :arrows_counterclockwise: [Especificação Suplementar](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
 ### Modelagem do negócio
 
