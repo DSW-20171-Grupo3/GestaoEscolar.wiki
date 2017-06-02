@@ -44,15 +44,15 @@
 
 > :arrows_counterclockwise: [Diagrama de Casos de Uso](Casos-de-Uso)
 
-> :arrows_counterclockwise: [Diagrama de Sequências](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Sequencia)
+> :white_check_mark: [Diagrama de Sequências](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Sequencia)
 
 ### Especificação de Casos de Uso
 
-> :arrows_counterclockwise: [UC01](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC01-Registrar-frequ%C3%AAncia)
+> :white_check_mark: [UC01](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC01-Registrar-frequ%C3%AAncia)
 
-> :arrows_counterclockwise: [UC02](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC02-Consultar-Frequencia)
+> :white_check_mark: [UC02](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC02-Consultar-Frequencia)
 
-> :arrows_counterclockwise: [UC03](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC03-Gerar-Relat%C3%B3rio)
+> :white_check_mark: [UC03](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC03-Gerar-Relat%C3%B3rio)
 
 ### Releases
 
