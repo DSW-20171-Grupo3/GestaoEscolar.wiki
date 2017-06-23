@@ -9,7 +9,7 @@
 ### Framework
 > :arrows_counterclockwise: [Framework](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Framework)
 
-> :arrows_counterclockwise: [Proposta de Projeto](https://github.com/DSW-20171Grupo3/GestaoEscolar/wiki/Proprosta-de-Projeto)
+> :arrows_counterclockwise: [Proposta de Projeto](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Proprosta-de-Projeto)
 
 > :arrows_counterclockwise: [Diagrama de Classe](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Classe)
 
