@@ -7,13 +7,12 @@
 > :white_check_mark: [Glossário](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Glossário)
 
 ### Framework
-> :arrows_counterclockwise: [Framework](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Framework)
 
-> :arrows_counterclockwise: [Proposta de Projeto](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Proprosta-de-Projeto)
+> :white_check_mark: [Proposta de Projeto](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Proprosta-de-Projeto)
 
-> :arrows_counterclockwise: [Diagrama de Classe](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Classe)
+> :white_check_mark: [Diagrama de Classe](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Classe)
 
-> :arrows_counterclockwise: [Frozen Spot & Hot Spot](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Frozen-Spots-&-Hot-Spots)
+> :white_check_mark: [Frozen Spot & Hot Spot](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Frozen-Spots-&-Hot-Spots)
 
 
 > :arrows_counterclockwise: [Folha De Estilo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Folha-de-Estilo)
