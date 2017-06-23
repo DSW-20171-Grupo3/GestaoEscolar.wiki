@@ -34,7 +34,7 @@ A principal feature de registrar ponto, configura um frozen spot do framework.
 
 Podemos caracterizar o framework do Gestão Escolar como Grey Box.
 
-Features Implementadas: 
+### Features Implementadas: 
 
 A primeira feature, implementa herança 
 
