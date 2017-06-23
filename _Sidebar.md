@@ -22,41 +22,41 @@
 
 ### Documentos de Análise
 
-> :arrows_counterclockwise: [Documento de Visão](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Documento-de-Vis%C3%A3o)
+> :white_check_mark: [Documento de Visão](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Documento-de-Vis%C3%A3o)
 
 ### Documentos de Controle
 
-> :arrows_counterclockwise: [Design Patterns](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Padroes)
+> :white_check_mark:[Design Patterns](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Padroes)
 
 ### Gerência
 
-> :arrows_counterclockwise: [Processo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Processo)
+> :white_check_mark: [Processo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Processo)
 
-> :arrows_counterclockwise: [Gerenciamento de Riscos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-de-Risco)
+> :white_check_mark: [Gerenciamento de Riscos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-de-Risco)
 
-> :arrows_counterclockwise: [Gerenciamento do Tempo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-do-Tempo)
+> :white_check_mark: [Gerenciamento do Tempo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-do-Tempo)
 
-> :arrows_counterclockwise: [Gerenciamento dos Custos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-dos-Custos)
+> :white_check_mark: [Gerenciamento dos Custos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Gerenciamento-dos-Custos)
 
-> :arrows_counterclockwise: [Gerenciamento de Configuração de Software](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software
+> ::white_check_mark: [Gerenciamento de Configuração de Software](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software
 )
 
 
 ### Requisitos
 
-> :arrows_counterclockwise: [5W2H](5W2H)
+> :white_check_mark: [5W2H](5W2H)
 
-> :arrows_counterclockwise: [Engenharia de Requisitos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Engenharia-de-Requisitos)
+> :white_check_mark: [Engenharia de Requisitos](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Engenharia-de-Requisitos)
 
-> :arrows_counterclockwise: [Especificação Suplementar](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
+> :white_check_mark: [Especificação Suplementar](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
 ### Modelagem do negócio
 
-> :arrows_counterclockwise: [Modelo de Domínio](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Modelo-de-Dominio)
+> :white_check_mark: [Modelo de Domínio](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Modelo-de-Dominio)
 
 > :white_check_mark: [Diagrama de Classes](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Classes)
 
-> :arrows_counterclockwise: [Diagrama de Casos de Uso](Casos-de-Uso)
+> :white_check_mark: [Diagrama de Casos de Uso](Casos-de-Uso)
 
 > :white_check_mark: [Diagrama de Sequências](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Diagrama-de-Sequencia)
 
@@ -72,7 +72,4 @@
 
 > :arrows_counterclockwise: [Release 1](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Release-1)
 
-### Padrões
-
-> :arrows_counterclockwise: [Padrões](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/padrões)
 
