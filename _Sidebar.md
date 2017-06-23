@@ -13,6 +13,8 @@
 
 > :arrows_counterclockwise: [Proposta de Projeto](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Proprosta-de-Projeto)
 
+> :arrows_counterclockwise: [Frozen Spot & Hot Spot] (https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Frozen-Spots-&-Hot-Spots)
+
 ### Documentos de Análise
 
 > :arrows_counterclockwise: [Documento de Visão](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Documento-de-Vis%C3%A3o)
