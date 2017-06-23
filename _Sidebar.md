@@ -11,6 +11,8 @@
 
 > :arrows_counterclockwise: [Folha De Estilo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Folha-de-Estilo)
 
+> :arrows_counterclockwise: [Proposta de Projeto](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Proprosta-de-Projeto)
+
 ### Documentos de Análise
 
 > :arrows_counterclockwise: [Documento de Visão](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Documento-de-Vis%C3%A3o)
