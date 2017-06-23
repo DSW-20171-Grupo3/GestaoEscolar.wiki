@@ -50,8 +50,6 @@
 
 > :white_check_mark: [UC03](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/UC03-Gerar-Relat%C3%B3rio)
 
-### Releases
 
-> :arrows_counterclockwise: [Release 1](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Release-1)
 
 
