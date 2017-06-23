@@ -11,7 +11,7 @@
 
 > :arrows_counterclockwise: [Folha De Estilo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Folha-de-Estilo)
 
-> :arrows_counterclockwise: [Proposta de Projeto](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Proprosta-de-Projeto)
+> :arrows_counterclockwise: [Proposta de Projeto](https://github.com/DSW-20171Grupo3/GestaoEscolar/wiki/Proprosta-de-Projeto)
 
 > :arrows_counterclockwise: [Frozen Spot & Hot Spot] (https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Frozen-Spots-&-Hot-Spots)
 
