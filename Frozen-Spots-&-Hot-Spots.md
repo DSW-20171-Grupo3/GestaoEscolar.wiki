@@ -37,5 +37,6 @@ Podemos caracterizar o framework do Gestão Escolar como Grey Box.
 Features Implementadas: 
 
 A primeira feature, implementa herança 
+
 A Segunda feature, implementa uma agregação.
 
