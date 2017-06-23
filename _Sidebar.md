@@ -2,7 +2,7 @@
 
 > :white_check_mark: [Home](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Home)
 
-> :white_check_mark: [Organização](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Organiza%C3%A7%C3%A3o)
+> :white_check_mark: [Apresentação do Projeto](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Organiza%C3%A7%C3%A3o)
 
 > :white_check_mark: [Glossário](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Glossário)
 
