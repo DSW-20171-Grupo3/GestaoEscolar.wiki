@@ -45,24 +45,3 @@ Eduardo Brasil|Agile Modeler, Gerente de Configuração, Escritor técnico, Dese
 João Pedro|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Rudmar Junior|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Matheus Mello|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
-
-
-##  Artefatos
-
-O sistema deverá conter os seguintes artefatos.
-
-* Documento de Visão
-* Casos de uso  
-* Diagrama de Classes
-* Diagrama de Sequência
-* Documento de Visão
-* Engenharia de Requisitos
-* Especificação de Cenários
-* Especificação Suplementar
-* Gerenciamento de Risco
-* Gerenciamento de Tempo
-* Glossário
-* Plano de Gerenciamento de Configuração de Software
-* Plano de Iteração
-* Processo
-* Regras de Negócio
