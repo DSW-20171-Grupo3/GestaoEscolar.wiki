@@ -19,7 +19,4 @@
 
 > :white_check_mark: [Frozen Spot & Hot Spot](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Frozen-Spots-&-Hot-Spots)
 
-
-> :arrows_counterclockwise: [Folha De Estilo](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Folha-de-Estilo)
-
 > :arrows_counterclockwise: [Manual de Utilização](https://github.com/DSW-20171-Grupo3/GestaoEscolar/wiki/Manual-de-Utiliza%C3%A7%C3%A3o)
